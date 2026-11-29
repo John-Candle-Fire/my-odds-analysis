@@ -1,0 +1,38 @@
+{
+    "meta": {
+        "date": "2026-11-29",
+        "race_number": 7,
+        "course": "沙田",
+        "distance": 1600,
+        "class": "第二班"
+    },
+    "ranking": {
+        "score1": 4,
+        "horse_name1": "櫻花酒杯",
+        "draw1": "10",
+        "score_value1": 59.62,
+        "factors1": {
+            "weight": 127.0,
+            "days_away": 41,
+            "fast_works": 5
+        },
+        "score2": 5,
+        "horse_name2": "包裝戰仕",
+        "draw2": "2",
+        "score_value2": 49.14,
+        "factors2": {
+            "weight": 127.0,
+            "days_away": 41,
+            "fast_works": 5
+        },
+        "score3": 2,
+        "horse_name3": "超輕鬆",
+        "draw3": "12",
+        "score_value3": 44.86,
+        "factors3": {
+            "weight": 134.0,
+            "days_away": 35,
+            "fast_works": 4
+        }
+    }
+}

@@ -1,0 +1,38 @@
+{
+    "meta": {
+        "date": "2026-11-29",
+        "race_number": 10,
+        "course": "沙田",
+        "distance": 1400,
+        "class": "第三班"
+    },
+    "ranking": {
+        "score1": 6,
+        "horse_name1": "巴閉精",
+        "draw1": "10",
+        "score_value1": 43.68,
+        "factors1": {
+            "weight": 127.0,
+            "days_away": 21,
+            "fast_works": 4
+        },
+        "score2": 13,
+        "horse_name2": "風采人生",
+        "draw2": "8",
+        "score_value2": 29.23,
+        "factors2": {
+            "weight": 120.0,
+            "days_away": 46,
+            "fast_works": 3
+        },
+        "score3": 5,
+        "horse_name3": "步風影",
+        "draw3": "13",
+        "score_value3": 23.73,
+        "factors3": {
+            "weight": 128.0,
+            "days_away": 21,
+            "fast_works": 4
+        }
+    }
+}

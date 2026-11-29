@@ -1,0 +1,38 @@
+{
+    "meta": {
+        "date": "2026-11-29",
+        "race_number": 2,
+        "course": "沙田",
+        "distance": 1200,
+        "class": "第四班"
+    },
+    "ranking": {
+        "score1": 3,
+        "horse_name1": "日馳千里",
+        "draw1": "1",
+        "score_value1": 36.24,
+        "factors1": {
+            "weight": 134.0,
+            "days_away": 32,
+            "fast_works": 3
+        },
+        "score2": 2,
+        "horse_name2": "文明戰士",
+        "draw2": "4",
+        "score_value2": 35.53,
+        "factors2": {
+            "weight": 135.0,
+            "days_away": 32,
+            "fast_works": 5
+        },
+        "score3": 1,
+        "horse_name3": "可靠大師",
+        "draw3": "5",
+        "score_value3": 24.62,
+        "factors3": {
+            "weight": 135.0,
+            "days_away": 32,
+            "fast_works": 5
+        }
+    }
+}

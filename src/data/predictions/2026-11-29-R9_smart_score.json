@@ -1,0 +1,38 @@
+{
+    "meta": {
+        "date": "2026-11-29",
+        "race_number": 9,
+        "course": "沙田",
+        "distance": 1600,
+        "class": "第三班"
+    },
+    "ranking": {
+        "score1": 9,
+        "horse_name1": "勁進駒",
+        "draw1": "8",
+        "score_value1": 24.44,
+        "factors1": {
+            "weight": 124.0,
+            "days_away": 32,
+            "fast_works": 5
+        },
+        "score2": 14,
+        "horse_name2": "香港仔",
+        "draw2": "14",
+        "score_value2": 15.44,
+        "factors2": {
+            "weight": 120.0,
+            "days_away": 21,
+            "fast_works": 4
+        },
+        "score3": 8,
+        "horse_name3": "自然動力",
+        "draw3": "9",
+        "score_value3": 15.0,
+        "factors3": {
+            "weight": 125.0,
+            "days_away": 21,
+            "fast_works": 3
+        }
+    }
+}

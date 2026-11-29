@@ -1,0 +1,38 @@
+{
+    "meta": {
+        "date": "2026-11-29",
+        "race_number": 6,
+        "course": "沙田",
+        "distance": 1600,
+        "class": "第四班"
+    },
+    "ranking": {
+        "score1": 14,
+        "horse_name1": "開心三多",
+        "draw1": "12",
+        "score_value1": 40.82,
+        "factors1": {
+            "weight": 116.0,
+            "days_away": 59,
+            "fast_works": 6
+        },
+        "score2": 12,
+        "horse_name2": "騰達勇士",
+        "draw2": "7",
+        "score_value2": 21.92,
+        "factors2": {
+            "weight": 122.0,
+            "days_away": 35,
+            "fast_works": 4
+        },
+        "score3": 4,
+        "horse_name3": "活力精神",
+        "draw3": "9",
+        "score_value3": 19.87,
+        "factors3": {
+            "weight": 128.0,
+            "days_away": 35,
+            "fast_works": 5
+        }
+    }
+}

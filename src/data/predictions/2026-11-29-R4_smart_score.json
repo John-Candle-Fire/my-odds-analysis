@@ -1,0 +1,38 @@
+{
+    "meta": {
+        "date": "2026-11-29",
+        "race_number": 4,
+        "course": "沙田",
+        "distance": 1400,
+        "class": "第四班"
+    },
+    "ranking": {
+        "score1": 4,
+        "horse_name1": "砂漿麒星",
+        "draw1": "8",
+        "score_value1": 33.7,
+        "factors1": {
+            "weight": 129.0,
+            "days_away": 63,
+            "fast_works": 4
+        },
+        "score2": 5,
+        "horse_name2": "華麗再贏",
+        "draw2": "12",
+        "score_value2": 32.13,
+        "factors2": {
+            "weight": 128.0,
+            "days_away": 21,
+            "fast_works": 4
+        },
+        "score3": 11,
+        "horse_name3": "飛馬精英",
+        "draw3": "3",
+        "score_value3": 18.6,
+        "factors3": {
+            "weight": 126.0,
+            "days_away": 15,
+            "fast_works": 2
+        }
+    }
+}

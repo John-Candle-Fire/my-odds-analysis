@@ -1,0 +1,179 @@
+{
+    "metadata": {
+        "date": "2026-11-29",
+        "generated_at": "2026-11-29 10:20:56"
+    },
+    "meeting_context": {
+        "volatility": "HIGH_VOLATILITY",
+        "attacking_stables": [
+            "大衛希斯",
+            "蔡約翰",
+            "呂健威",
+            "羅富全",
+            "告東尼",
+            "廖康銘",
+            "方嘉柏",
+            "游達榮"
+        ],
+        "attacking_jockeys": [
+            "潘頓",
+            "艾兆禮",
+            "何澤堯",
+            "巴度",
+            "霍宏聲",
+            "麥文堅"
+        ]
+    },
+    "details": {
+        "stable_attack_stats": [
+            {
+                "trainer": "大衛希斯",
+                "strong_chances_count": 7,
+                "tier": 1
+            },
+            {
+                "trainer": "蔡約翰",
+                "strong_chances_count": 4,
+                "tier": 1
+            },
+            {
+                "trainer": "呂健威",
+                "strong_chances_count": 4,
+                "tier": 1
+            },
+            {
+                "trainer": "羅富全",
+                "strong_chances_count": 4,
+                "tier": 1
+            },
+            {
+                "trainer": "告東尼",
+                "strong_chances_count": 3,
+                "tier": 1
+            },
+            {
+                "trainer": "廖康銘",
+                "strong_chances_count": 3,
+                "tier": 1
+            },
+            {
+                "trainer": "方嘉柏",
+                "strong_chances_count": 3,
+                "tier": 1
+            },
+            {
+                "trainer": "游達榮",
+                "strong_chances_count": 3,
+                "tier": 2
+            }
+        ],
+        "jockey_attack_stats": [
+            {
+                "jockey": "潘頓",
+                "strong_chances_count": 10,
+                "tier": 1
+            },
+            {
+                "jockey": "艾兆禮",
+                "strong_chances_count": 4,
+                "tier": 1
+            },
+            {
+                "jockey": "何澤堯",
+                "strong_chances_count": 7,
+                "tier": 2
+            },
+            {
+                "jockey": "巴度",
+                "strong_chances_count": 4,
+                "tier": 2
+            },
+            {
+                "jockey": "霍宏聲",
+                "strong_chances_count": 3,
+                "tier": 2
+            },
+            {
+                "jockey": "麥文堅",
+                "strong_chances_count": 5,
+                "tier": 3
+            }
+        ],
+        "race_volatility": {
+            "1": "STANDARD-Weak Favorite Race",
+            "2": "STANDARD-Two Contender No Dominant Favorite",
+            "3": "CHAOS-Multi Contender No Dominant Favorite",
+            "4": "CHAOS-Weak Favorite Race",
+            "5": "STANDARD-Multi Contender No Dominant Favorite",
+            "6": "CHAOS-Strong Favorite Race",
+            "7": "STANDARD-Super Strong Favorite Race",
+            "8": "CHAOS-Two Contender No Dominant Favorite",
+            "9": "CHAOS-Strong Favorite Race",
+            "10": "CHAOS-Strong Favorite Race",
+            "11": "CHAOS-Two Contender No Dominant Favorite"
+        },
+        "traffic_risks": [
+            {
+                "race_number": 6,
+                "bias": "STRONG_FAVOR_INNER",
+                "field_size": 14
+            },
+            {
+                "race_number": 7,
+                "bias": "STRONG_FAVOR_INNER",
+                "field_size": 13
+            },
+            {
+                "race_number": 9,
+                "bias": "STRONG_FAVOR_INNER",
+                "field_size": 14
+            }
+        ],
+        "scenario_A_late_steamers": [
+            {
+                "race_number": 2,
+                "late_steamer": 7,
+                "late_steamer_name": "電子好好"
+            },
+            {
+                "race_number": 6,
+                "late_steamer": 7,
+                "late_steamer_name": "數據派"
+            }
+        ],
+        "scenario_B_early_favorites": [
+            {
+                "race_number": 3,
+                "early_favorite": 4,
+                "early_favorite_name": "彪形勇將"
+            }
+        ],
+        "jockey_upgrades": [
+            {
+                "race": 1,
+                "horse": "東方魅影",
+                "switch": "袁幸堯(T3) -> 潘頓(T1)"
+            },
+            {
+                "race": 2,
+                "horse": "可靠大師",
+                "switch": "黃寶妮(T3) -> 潘頓(T1)"
+            },
+            {
+                "race": 6,
+                "horse": "活力精神",
+                "switch": "梁家俊(T3) -> 潘頓(T1)"
+            },
+            {
+                "race": 7,
+                "horse": "超輕鬆",
+                "switch": "周俊樂(T3) -> 艾兆禮(T1)"
+            },
+            {
+                "race": 8,
+                "horse": "怡傲錢莊",
+                "switch": "周俊樂(T3) -> 潘頓(T1)"
+            }
+        ]
+    }
+}

@@ -1,0 +1,38 @@
+{
+    "meta": {
+        "date": "2026-11-29",
+        "race_number": 3,
+        "course": "沙田",
+        "distance": 1200,
+        "class": "第四班"
+    },
+    "ranking": {
+        "score1": 4,
+        "horse_name1": "彪形勇將",
+        "draw1": "1",
+        "score_value1": 27.84,
+        "factors1": {
+            "weight": 131.0,
+            "days_away": 41,
+            "fast_works": 5
+        },
+        "score2": 11,
+        "horse_name2": "閃電奇駿",
+        "draw2": "11",
+        "score_value2": 25.1,
+        "factors2": {
+            "weight": 126.0,
+            "days_away": 15,
+            "fast_works": 3
+        },
+        "score3": 7,
+        "horse_name3": "合夥智能",
+        "draw3": "12",
+        "score_value3": 22.46,
+        "factors3": {
+            "weight": 126.0,
+            "days_away": 35,
+            "fast_works": 5
+        }
+    }
+}
