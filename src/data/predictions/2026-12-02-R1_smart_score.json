@@ -1,0 +1,38 @@
+{
+    "meta": {
+        "date": "2026-12-02",
+        "race_number": 1,
+        "course": "跑馬地",
+        "distance": 1000,
+        "class": "第五班"
+    },
+    "ranking": {
+        "score1": 8,
+        "horse_name1": "喆喆友福",
+        "draw1": "11",
+        "score_value1": 17.54,
+        "factors1": {
+            "weight": 131.0,
+            "days_away": 14,
+            "fast_works": 2
+        },
+        "score2": 10,
+        "horse_name2": "精益大師",
+        "draw2": "3",
+        "score_value2": 12.8,
+        "factors2": {
+            "weight": 128.0,
+            "days_away": 14,
+            "fast_works": 0
+        },
+        "score3": 5,
+        "horse_name3": "悠然常勝",
+        "draw3": "8",
+        "score_value3": 10.4,
+        "factors3": {
+            "weight": 133.0,
+            "days_away": 10,
+            "fast_works": 0
+        }
+    }
+}

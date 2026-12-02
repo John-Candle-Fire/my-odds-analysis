@@ -1,0 +1,197 @@
+{
+    "metadata": {
+        "date": "2026-12-02",
+        "generated_at": "2026-12-02 17:31:49"
+    },
+    "meeting_context": {
+        "volatility": "STANDARD",
+        "attacking_stables": [
+            "方嘉柏",
+            "沈集成",
+            "大衛希斯",
+            "蔡約翰",
+            "韋達",
+            "甘敏斯",
+            "巫偉傑",
+            "黎昭昇",
+            "徐雨石"
+        ],
+        "attacking_jockeys": [
+            "潘頓",
+            "紀仁安",
+            "艾兆禮",
+            "田泰安",
+            "霍宏聲",
+            "梁家俊",
+            "麥文堅"
+        ]
+    },
+    "details": {
+        "stable_attack_stats": [
+            {
+                "trainer": "方嘉柏",
+                "strong_chances_count": 4,
+                "tier": 1
+            },
+            {
+                "trainer": "沈集成",
+                "strong_chances_count": 3,
+                "tier": 1
+            },
+            {
+                "trainer": "大衛希斯",
+                "strong_chances_count": 3,
+                "tier": 1
+            },
+            {
+                "trainer": "蔡約翰",
+                "strong_chances_count": 3,
+                "tier": 1
+            },
+            {
+                "trainer": "韋達",
+                "strong_chances_count": 4,
+                "tier": 2
+            },
+            {
+                "trainer": "甘敏斯",
+                "strong_chances_count": 4,
+                "tier": 2
+            },
+            {
+                "trainer": "巫偉傑",
+                "strong_chances_count": 3,
+                "tier": 2
+            },
+            {
+                "trainer": "黎昭昇",
+                "strong_chances_count": 3,
+                "tier": 3
+            },
+            {
+                "trainer": "徐雨石",
+                "strong_chances_count": 3,
+                "tier": 3
+            }
+        ],
+        "jockey_attack_stats": [
+            {
+                "jockey": "潘頓",
+                "strong_chances_count": 8,
+                "tier": 1
+            },
+            {
+                "jockey": "紀仁安",
+                "strong_chances_count": 5,
+                "tier": 1
+            },
+            {
+                "jockey": "艾兆禮",
+                "strong_chances_count": 3,
+                "tier": 1
+            },
+            {
+                "jockey": "田泰安",
+                "strong_chances_count": 4,
+                "tier": 2
+            },
+            {
+                "jockey": "霍宏聲",
+                "strong_chances_count": 3,
+                "tier": 2
+            },
+            {
+                "jockey": "梁家俊",
+                "strong_chances_count": 4,
+                "tier": 3
+            },
+            {
+                "jockey": "麥文堅",
+                "strong_chances_count": 3,
+                "tier": 3
+            }
+        ],
+        "race_volatility": {
+            "1": "STANDARD-Two Contender No Dominant Favorite",
+            "2": "STANDARD-Two Contender Race",
+            "3": "CHAOS-Two Contender No Dominant Favorite",
+            "4": "STANDARD-Two Contender No Dominant Favorite",
+            "5": "STANDARD-Two Contender Race",
+            "6": "STANDARD-Strong Favorite Race",
+            "7": "CHAOS-Open Race Weak Favorite",
+            "8": "CHAOS-Two Contender No Dominant Favorite",
+            "9": "STANDARD-Two Contender No Dominant Favorite"
+        },
+        "traffic_risks": [],
+        "scenario_A_late_steamers": [
+            {
+                "race_number": 1,
+                "late_steamer": 4,
+                "late_steamer_name": "皇金合"
+            },
+            {
+                "race_number": 7,
+                "late_steamer": 5,
+                "late_steamer_name": "假面勇士"
+            },
+            {
+                "race_number": 9,
+                "late_steamer": 3,
+                "late_steamer_name": "英駿飛駒"
+            }
+        ],
+        "scenario_B_early_favorites": [],
+        "jockey_upgrades": [
+            {
+                "race": 1,
+                "horse": "喜樂之星",
+                "switch": "巫顯東(T4) -> 紀仁安(T1)"
+            },
+            {
+                "race": 3,
+                "horse": "醒先生",
+                "switch": "周俊樂(T3) -> 潘頓(T1)"
+            },
+            {
+                "race": 4,
+                "horse": "優才",
+                "switch": "周俊樂(T3) -> 紀仁安(T1)"
+            },
+            {
+                "race": 5,
+                "horse": "順勢而行",
+                "switch": "潘明輝(T3) -> 潘頓(T1)"
+            },
+            {
+                "race": 5,
+                "horse": "鋼鐵安防",
+                "switch": "周俊樂(T3) -> 紀仁安(T1)"
+            },
+            {
+                "race": 6,
+                "horse": "擅搏",
+                "switch": "蔡明紹(T3) -> 艾兆禮(T1)"
+            },
+            {
+                "race": 7,
+                "horse": "飛馬座",
+                "switch": "奧璇璧(T3) -> 紀仁安(T1)"
+            },
+            {
+                "race": 8,
+                "horse": "神鵰",
+                "switch": "周俊樂(T3) -> 潘頓(T1)"
+            },
+            {
+                "race": 9,
+                "horse": "好實力",
+                "switch": "周俊樂(T3) -> 紀仁安(T1)"
+            },
+            {
+                "race": 9,
+                "horse": "盈好威楓",
+                "switch": "袁幸堯(T3) -> 潘頓(T1)"
+            }
+        ]
+    }
+}

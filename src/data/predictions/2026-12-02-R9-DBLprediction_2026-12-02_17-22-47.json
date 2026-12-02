@@ -1,0 +1,15 @@
+{
+  "race_date": "2026-12-02",
+  "race_number": 9,
+  "timestamp_source": "2026-12-02_17-22-47",
+  "type": "DBL",
+  "DBL1": 4,
+  "DBL2": 8,
+  "DBL3": 1,
+  "analysis_type": "dd_insider_detection",
+  "methods_used": [
+    "dd_second_leg_place_underlay",
+    "dd_second_leg_win_underlay"
+  ],
+  "total_signals": 12
+}

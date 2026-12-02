@@ -1,0 +1,38 @@
+{
+    "meta": {
+        "date": "2026-12-02",
+        "race_number": 9,
+        "course": "跑馬地",
+        "distance": 1800,
+        "class": "第三班"
+    },
+    "ranking": {
+        "score1": 4,
+        "horse_name1": "盈好威楓",
+        "draw1": "7",
+        "score_value1": 28.56,
+        "factors1": {
+            "weight": 133.0,
+            "days_away": 14,
+            "fast_works": 2
+        },
+        "score2": 7,
+        "horse_name2": "爆得美麗",
+        "draw2": "12",
+        "score_value2": 28.51,
+        "factors2": {
+            "weight": 126.0,
+            "days_away": 259,
+            "fast_works": 6
+        },
+        "score3": 8,
+        "horse_name3": "金錢遊戲",
+        "draw3": "8",
+        "score_value3": 24.49,
+        "factors3": {
+            "weight": 125.0,
+            "days_away": 7,
+            "fast_works": 0
+        }
+    }
+}

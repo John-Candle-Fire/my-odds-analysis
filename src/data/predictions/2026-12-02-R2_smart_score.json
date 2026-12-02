@@ -1,0 +1,38 @@
+{
+    "meta": {
+        "date": "2026-12-02",
+        "race_number": 2,
+        "course": "跑馬地",
+        "distance": 1800,
+        "class": "第五班"
+    },
+    "ranking": {
+        "score1": 6,
+        "horse_name1": "發財金戈",
+        "draw1": "6",
+        "score_value1": 31.2,
+        "factors1": {
+            "weight": 130.0,
+            "days_away": 21,
+            "fast_works": 3
+        },
+        "score2": 9,
+        "horse_name2": "銳一",
+        "draw2": "2",
+        "score_value2": 28.18,
+        "factors2": {
+            "weight": 125.0,
+            "days_away": 7,
+            "fast_works": 0
+        },
+        "score3": 12,
+        "horse_name3": "威威父子",
+        "draw3": "9",
+        "score_value3": 22.37,
+        "factors3": {
+            "weight": 122.0,
+            "days_away": 21,
+            "fast_works": 3
+        }
+    }
+}

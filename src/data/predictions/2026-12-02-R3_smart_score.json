@@ -1,0 +1,47 @@
+{
+    "meta": {
+        "date": "2026-12-02",
+        "race_number": 3,
+        "course": "跑馬地",
+        "distance": 1200,
+        "class": "第四班"
+    },
+    "ranking": {
+        "score1": 12,
+        "horse_name1": "雷神太保",
+        "draw1": "5",
+        "score_value1": 4.3,
+        "factors1": {
+            "base": 1.0,
+            "workout": 0.5,
+            "age_pen": 0.0,
+            "jt_bonus": 1.6,
+            "pace_wt": 1.1999999999999997,
+            "volatility": 0.0
+        },
+        "score2": 6,
+        "horse_name2": "極速寶寶",
+        "draw2": "3",
+        "score_value2": 4.1,
+        "factors2": {
+            "base": 1.0,
+            "workout": 0.5,
+            "age_pen": 0.0,
+            "jt_bonus": 1.6,
+            "pace_wt": 0.9999999999999996,
+            "volatility": 0.0
+        },
+        "score3": 5,
+        "horse_name3": "花好月盈",
+        "draw3": "1",
+        "score_value3": 3.6,
+        "factors3": {
+            "base": 1.0,
+            "workout": 0.5,
+            "age_pen": -1.0,
+            "jt_bonus": 1.6,
+            "pace_wt": 1.5,
+            "volatility": 0.0
+        }
+    }
+}
