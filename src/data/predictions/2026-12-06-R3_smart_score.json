@@ -1,0 +1,38 @@
+{
+    "meta": {
+        "date": "2026-12-06",
+        "race_number": 3,
+        "course": "沙田",
+        "distance": 1200,
+        "class": "第四班"
+    },
+    "ranking": {
+        "score1": 1,
+        "horse_name1": "八玲瓏",
+        "draw1": "8",
+        "score_value1": 27.65,
+        "factors1": {
+            "weight": 134.0,
+            "days_away": 28,
+            "fast_works": 6
+        },
+        "score2": 8,
+        "horse_name2": "烈進駒",
+        "draw2": "12",
+        "score_value2": 19.3,
+        "factors2": {
+            "weight": 127.0,
+            "days_away": 66,
+            "fast_works": 5
+        },
+        "score3": 11,
+        "horse_name3": "升升雙息",
+        "draw3": "7",
+        "score_value3": 14.62,
+        "factors3": {
+            "weight": 121.0,
+            "days_away": 22,
+            "fast_works": 4
+        }
+    }
+}

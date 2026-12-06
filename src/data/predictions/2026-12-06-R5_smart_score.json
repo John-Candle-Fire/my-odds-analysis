@@ -1,0 +1,38 @@
+{
+    "meta": {
+        "date": "2026-12-06",
+        "race_number": 5,
+        "course": "沙田",
+        "distance": 1400,
+        "class": "第四班"
+    },
+    "ranking": {
+        "score1": 1,
+        "horse_name1": "美麗大獎",
+        "draw1": "13",
+        "score_value1": 35.42,
+        "factors1": {
+            "weight": 135.0,
+            "days_away": 28,
+            "fast_works": 6
+        },
+        "score2": 1,
+        "horse_name2": "美麗大獎",
+        "draw2": "13",
+        "score_value2": 35.42,
+        "factors2": {
+            "weight": 135.0,
+            "days_away": 28,
+            "fast_works": 6
+        },
+        "score3": 10,
+        "horse_name3": "你知我寶",
+        "draw3": "2",
+        "score_value3": 34.27,
+        "factors3": {
+            "weight": 121.0,
+            "days_away": 28,
+            "fast_works": 5
+        }
+    }
+}

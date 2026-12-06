@@ -1,0 +1,38 @@
+{
+    "meta": {
+        "date": "2026-12-06",
+        "race_number": 10,
+        "course": "沙田",
+        "distance": 1650,
+        "class": "第三班"
+    },
+    "ranking": {
+        "score1": 5,
+        "horse_name1": "勁勇皇駒",
+        "draw1": "8",
+        "score_value1": 37.44,
+        "factors1": {
+            "weight": 124.0,
+            "days_away": 22,
+            "fast_works": 5
+        },
+        "score2": 8,
+        "horse_name2": "正義波",
+        "draw2": "11",
+        "score_value2": 27.36,
+        "factors2": {
+            "weight": 122.0,
+            "days_away": 22,
+            "fast_works": 3
+        },
+        "score3": 14,
+        "horse_name3": "奮鬥心",
+        "draw3": "7",
+        "score_value3": 26.71,
+        "factors3": {
+            "weight": 120.0,
+            "days_away": 22,
+            "fast_works": 4
+        }
+    }
+}

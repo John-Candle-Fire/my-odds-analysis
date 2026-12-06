@@ -1,0 +1,38 @@
+{
+    "meta": {
+        "date": "2026-12-06",
+        "race_number": 4,
+        "course": "沙田",
+        "distance": 1200,
+        "class": "第四班"
+    },
+    "ranking": {
+        "score1": 1,
+        "horse_name1": "穿甲戰鷹",
+        "draw1": "4",
+        "score_value1": 41.62,
+        "factors1": {
+            "weight": 135.0,
+            "days_away": 39,
+            "fast_works": 4
+        },
+        "score2": 2,
+        "horse_name2": "伶俐驫駒",
+        "draw2": "3",
+        "score_value2": 27.72,
+        "factors2": {
+            "weight": 133.0,
+            "days_away": 25,
+            "fast_works": 6
+        },
+        "score3": 11,
+        "horse_name3": "嘉應光彩",
+        "draw3": "6",
+        "score_value3": 26.35,
+        "factors3": {
+            "weight": 120.0,
+            "days_away": 28,
+            "fast_works": 5
+        }
+    }
+}

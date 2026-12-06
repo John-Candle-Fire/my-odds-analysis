@@ -1,0 +1,38 @@
+{
+    "meta": {
+        "date": "2026-12-06",
+        "race_number": 9,
+        "course": "沙田",
+        "distance": 1200,
+        "class": "第二班"
+    },
+    "ranking": {
+        "score1": 5,
+        "horse_name1": "致力之城",
+        "draw1": "8",
+        "score_value1": 60.19,
+        "factors1": {
+            "weight": 124.0,
+            "days_away": 39,
+            "fast_works": 5
+        },
+        "score2": 2,
+        "horse_name2": "興馳千里",
+        "draw2": "10",
+        "score_value2": 39.46,
+        "factors2": {
+            "weight": 132.0,
+            "days_away": 22,
+            "fast_works": 5
+        },
+        "score3": 1,
+        "horse_name3": "維港智能",
+        "draw3": "3",
+        "score_value3": 36.67,
+        "factors3": {
+            "weight": 135.0,
+            "days_away": 35,
+            "fast_works": 5
+        }
+    }
+}

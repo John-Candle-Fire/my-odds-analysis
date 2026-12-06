@@ -1,0 +1,38 @@
+{
+    "meta": {
+        "date": "2026-12-06",
+        "race_number": 2,
+        "course": "沙田",
+        "distance": 1650,
+        "class": "第五班"
+    },
+    "ranking": {
+        "score1": 11,
+        "horse_name1": "東方魅影",
+        "draw1": "3",
+        "score_value1": 27.59,
+        "factors1": {
+            "weight": 119.0,
+            "days_away": 7,
+            "fast_works": 1
+        },
+        "score2": 3,
+        "horse_name2": "光輝歲月",
+        "draw2": "8",
+        "score_value2": 26.96,
+        "factors2": {
+            "weight": 135.0,
+            "days_away": 22,
+            "fast_works": 2
+        },
+        "score3": 4,
+        "horse_name3": "我最好",
+        "draw3": "7",
+        "score_value3": 25.06,
+        "factors3": {
+            "weight": 135.0,
+            "days_away": 35,
+            "fast_works": 5
+        }
+    }
+}

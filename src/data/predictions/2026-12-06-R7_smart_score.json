@@ -1,0 +1,38 @@
+{
+    "meta": {
+        "date": "2026-12-06",
+        "race_number": 7,
+        "course": "沙田",
+        "distance": 1650,
+        "class": "第四班"
+    },
+    "ranking": {
+        "score1": 4,
+        "horse_name1": "精明選擇",
+        "draw1": "3",
+        "score_value1": 43.34,
+        "factors1": {
+            "weight": 133.0,
+            "days_away": 39,
+            "fast_works": 5
+        },
+        "score2": 3,
+        "horse_name2": "本領非凡",
+        "draw2": "12",
+        "score_value2": 28.92,
+        "factors2": {
+            "weight": 133.0,
+            "days_away": 46,
+            "fast_works": 5
+        },
+        "score3": 9,
+        "horse_name3": "喜駿昇星",
+        "draw3": "14",
+        "score_value3": 22.56,
+        "factors3": {
+            "weight": 124.0,
+            "days_away": 39,
+            "fast_works": 5
+        }
+    }
+}
