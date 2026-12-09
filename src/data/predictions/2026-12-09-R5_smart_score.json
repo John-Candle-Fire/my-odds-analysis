@@ -1,0 +1,38 @@
+{
+    "meta": {
+        "date": "2026-12-09",
+        "race_number": 5,
+        "course": "跑馬地",
+        "distance": 1650,
+        "class": "第四班"
+    },
+    "ranking": {
+        "score1": 10,
+        "horse_name1": "爆竹",
+        "draw1": "10",
+        "score_value1": 38.88,
+        "factors1": {
+            "weight": 126.0,
+            "days_away": 35,
+            "fast_works": 4
+        },
+        "score2": 7,
+        "horse_name2": "開心旺財",
+        "draw2": "11",
+        "score_value2": 35.52,
+        "factors2": {
+            "weight": 127.0,
+            "days_away": 28,
+            "fast_works": 4
+        },
+        "score3": 8,
+        "horse_name3": "勤德天下",
+        "draw3": "12",
+        "score_value3": 34.02,
+        "factors3": {
+            "weight": 126.0,
+            "days_away": 28,
+            "fast_works": 5
+        }
+    }
+}

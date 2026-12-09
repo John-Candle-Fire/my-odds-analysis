@@ -1,0 +1,223 @@
+{
+    "metadata": {
+        "date": "2026-12-09",
+        "generated_at": "2026-12-09 17:33:00"
+    },
+    "meeting_context": {
+        "volatility": "STANDARD",
+        "attacking_stables": [
+            "方嘉柏",
+            "沈集成",
+            "廖康銘",
+            "蔡約翰",
+            "大衛希斯",
+            "告東尼",
+            "黎昭昇"
+        ],
+        "attacking_jockeys": [
+            "莫雷拉",
+            "潘頓",
+            "巴米高",
+            "莫雅",
+            "何澤堯",
+            "麥道朗",
+            "田泰安",
+            "周俊樂",
+            "麥文堅"
+        ]
+    },
+    "details": {
+        "stable_attack_stats": [
+            {
+                "trainer": "方嘉柏",
+                "strong_chances_count": 7,
+                "tier": 1
+            },
+            {
+                "trainer": "沈集成",
+                "strong_chances_count": 4,
+                "tier": 1
+            },
+            {
+                "trainer": "廖康銘",
+                "strong_chances_count": 4,
+                "tier": 1
+            },
+            {
+                "trainer": "蔡約翰",
+                "strong_chances_count": 4,
+                "tier": 1
+            },
+            {
+                "trainer": "大衛希斯",
+                "strong_chances_count": 4,
+                "tier": 1
+            },
+            {
+                "trainer": "告東尼",
+                "strong_chances_count": 4,
+                "tier": 1
+            },
+            {
+                "trainer": "黎昭昇",
+                "strong_chances_count": 3,
+                "tier": 3
+            }
+        ],
+        "jockey_attack_stats": [
+            {
+                "jockey": "莫雷拉",
+                "strong_chances_count": 6,
+                "tier": 1
+            },
+            {
+                "jockey": "潘頓",
+                "strong_chances_count": 4,
+                "tier": 1
+            },
+            {
+                "jockey": "巴米高",
+                "strong_chances_count": 3,
+                "tier": 1
+            },
+            {
+                "jockey": "莫雅",
+                "strong_chances_count": 3,
+                "tier": 1
+            },
+            {
+                "jockey": "何澤堯",
+                "strong_chances_count": 4,
+                "tier": 2
+            },
+            {
+                "jockey": "麥道朗",
+                "strong_chances_count": 3,
+                "tier": 2
+            },
+            {
+                "jockey": "田泰安",
+                "strong_chances_count": 3,
+                "tier": 2
+            },
+            {
+                "jockey": "周俊樂",
+                "strong_chances_count": 4,
+                "tier": 3
+            },
+            {
+                "jockey": "麥文堅",
+                "strong_chances_count": 4,
+                "tier": 3
+            }
+        ],
+        "race_volatility": {
+            "1": "STANDARD-Two Contender No Dominant Favorite",
+            "2": "STANDARD-Two Contender Race",
+            "3": "STANDARD-Multi Contender Dominant Favorite",
+            "4": "STANDARD-Two Contender No Dominant Favorite",
+            "5": "STANDARD-Weak Favorite Race",
+            "6": "STANDARD-Two Contender No Dominant Favorite",
+            "7": "STANDARD-Multi Contender No Dominant Favorite",
+            "8": "STANDARD-Strong Favorite Race",
+            "9": "STANDARD-Two Contender No Dominant Favorite"
+        },
+        "traffic_risks": [],
+        "scenario_A_late_steamers": [
+            {
+                "race_number": 3,
+                "late_steamer": 7,
+                "late_steamer_name": "凝聚美麗"
+            },
+            {
+                "race_number": 3,
+                "late_steamer": 11,
+                "late_steamer_name": "經典多寶"
+            },
+            {
+                "race_number": 9,
+                "late_steamer": 1,
+                "late_steamer_name": "太陽勇士"
+            }
+        ],
+        "scenario_B_early_favorites": [
+            {
+                "race_number": 8,
+                "early_favorite": 7,
+                "early_favorite_name": "繼往開來"
+            }
+        ],
+        "jockey_upgrades": [
+            {
+                "race": 2,
+                "horse": "有財有勢",
+                "switch": "蔡明紹(T3) -> 艾兆禮(T1)"
+            },
+            {
+                "race": 3,
+                "horse": "紅愛舍",
+                "switch": "楊明綸(T3) -> 紀仁安(T1)"
+            },
+            {
+                "race": 3,
+                "horse": "順善寶",
+                "switch": "黃智弘(T4) -> 莫雷拉(T1)"
+            },
+            {
+                "race": 4,
+                "horse": "超強六十",
+                "switch": "黃智弘(T4) -> 潘頓(T1)"
+            },
+            {
+                "race": 4,
+                "horse": "友得盈",
+                "switch": "周俊樂(T3) -> 金美琪(T1)"
+            },
+            {
+                "race": 5,
+                "horse": "金駒永騰",
+                "switch": "袁幸堯(T3) -> 巴米高(T1)"
+            },
+            {
+                "race": 7,
+                "horse": "將睿",
+                "switch": "周俊樂(T3) -> 莫雅(T1)"
+            },
+            {
+                "race": 7,
+                "horse": "都靈冠星",
+                "switch": "楊明綸(T3) -> 金美琪(T1)"
+            },
+            {
+                "race": 8,
+                "horse": "隨想曲",
+                "switch": "巫顯東(T4) -> 布宜學(T1)"
+            },
+            {
+                "race": 8,
+                "horse": "驕陽雄心",
+                "switch": "周俊樂(T3) -> 莫雅(T1)"
+            },
+            {
+                "race": 8,
+                "horse": "財將",
+                "switch": "鍾易禮(T3) -> 潘頓(T1)"
+            },
+            {
+                "race": 8,
+                "horse": "星運少爵",
+                "switch": "黃智弘(T4) -> 莫雷拉(T1)"
+            },
+            {
+                "race": 8,
+                "horse": "新力",
+                "switch": "楊明綸(T3) -> 金美琪(T1)"
+            },
+            {
+                "race": 9,
+                "horse": "非惟僥倖",
+                "switch": "奧璇璧(T3) -> 艾兆禮(T1)"
+            }
+        ]
+    }
+}

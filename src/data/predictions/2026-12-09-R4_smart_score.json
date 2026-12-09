@@ -1,0 +1,38 @@
+{
+    "meta": {
+        "date": "2026-12-09",
+        "race_number": 4,
+        "course": "跑馬地",
+        "distance": 1000,
+        "class": "第四班"
+    },
+    "ranking": {
+        "score1": 7,
+        "horse_name1": "鄉村威龍",
+        "draw1": "5",
+        "score_value1": 34.32,
+        "factors1": {
+            "weight": 127.0,
+            "days_away": 21,
+            "fast_works": 4
+        },
+        "score2": 4,
+        "horse_name2": "紅海旺",
+        "draw2": "1",
+        "score_value2": 33.1,
+        "factors2": {
+            "weight": 132.0,
+            "days_away": 14,
+            "fast_works": 2
+        },
+        "score3": 3,
+        "horse_name3": "非凡時刻",
+        "draw3": "9",
+        "score_value3": 29.5,
+        "factors3": {
+            "weight": 134.0,
+            "days_away": 14,
+            "fast_works": 1
+        }
+    }
+}

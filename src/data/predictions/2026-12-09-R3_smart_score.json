@@ -1,0 +1,47 @@
+{
+    "meta": {
+        "date": "2026-12-09",
+        "race_number": 3,
+        "course": "跑馬地",
+        "distance": 1200,
+        "class": "第四班"
+    },
+    "ranking": {
+        "score1": 6,
+        "horse_name1": "順善寶",
+        "draw1": "8",
+        "score_value1": 6.699999999999999,
+        "factors1": {
+            "base": 3.0,
+            "workout": 0.5,
+            "age_pen": 0.0,
+            "jt_bonus": 3.1999999999999993,
+            "pace_wt": 0.0,
+            "volatility": 0.0
+        },
+        "score2": 1,
+        "horse_name2": "蓮冠皇",
+        "draw2": "3",
+        "score_value2": 5.075,
+        "factors2": {
+            "base": 1.0,
+            "workout": 0.5,
+            "age_pen": 0.0,
+            "jt_bonus": 3.2,
+            "pace_wt": 0.375,
+            "volatility": 0.0
+        },
+        "score3": 9,
+        "horse_name3": "創寶駒",
+        "draw3": "2",
+        "score_value3": 5.075,
+        "factors3": {
+            "base": 0.0,
+            "workout": 0.5,
+            "age_pen": 0.0,
+            "jt_bonus": 3.2,
+            "pace_wt": 1.375,
+            "volatility": 0.0
+        }
+    }
+}

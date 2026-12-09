@@ -1,0 +1,38 @@
+{
+    "meta": {
+        "date": "2026-12-09",
+        "race_number": 2,
+        "course": "跑馬地",
+        "distance": 1650,
+        "class": "第四班"
+    },
+    "ranking": {
+        "score1": 8,
+        "horse_name1": "頑童",
+        "draw1": "3",
+        "score_value1": 36.36,
+        "factors1": {
+            "weight": 123.0,
+            "days_away": 35,
+            "fast_works": 4
+        },
+        "score2": 2,
+        "horse_name2": "龍虎精神",
+        "draw2": "6",
+        "score_value2": 27.12,
+        "factors2": {
+            "weight": 135.0,
+            "days_away": 38,
+            "fast_works": 5
+        },
+        "score3": 4,
+        "horse_name3": "鬥志波",
+        "draw3": "11",
+        "score_value3": 21.36,
+        "factors3": {
+            "weight": 128.0,
+            "days_away": 28,
+            "fast_works": 5
+        }
+    }
+}

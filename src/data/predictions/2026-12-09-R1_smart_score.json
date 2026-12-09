@@ -1,0 +1,23 @@
+{
+    "meta": {
+        "date": "2026-12-09",
+        "race_number": 1,
+        "course": "跑馬地",
+        "distance": 1200,
+        "class": "第五班"
+    },
+    "ranking": {
+        "score1": 2,
+        "horse_name1": "勝利君子",
+        "draw1": "1",
+        "score_value1": 4.7,
+        "factors1": {
+            "base": 1.0,
+            "workout": 0.5,
+            "age_pen": 0.0,
+            "jt_bonus": 3.2,
+            "pace_wt": 0.0,
+            "volatility": 0.0
+        },
+        "score2": 3,
+        "horse_name2": 

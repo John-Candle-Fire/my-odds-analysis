@@ -1,0 +1,38 @@
+{
+    "meta": {
+        "date": "2026-12-09",
+        "race_number": 9,
+        "course": "跑馬地",
+        "distance": 1800,
+        "class": "第二班"
+    },
+    "ranking": {
+        "score1": 4,
+        "horse_name1": "幸運派彩",
+        "draw1": "3",
+        "score_value1": 42.72,
+        "factors1": {
+            "weight": 120.0,
+            "days_away": 28,
+            "fast_works": 5
+        },
+        "score2": 3,
+        "horse_name2": "一生好彩",
+        "draw2": "8",
+        "score_value2": 37.04,
+        "factors2": {
+            "weight": 120.0,
+            "days_away": 28,
+            "fast_works": 4
+        },
+        "score3": 2,
+        "horse_name3": "極光之子",
+        "draw3": "1",
+        "score_value3": 29.48,
+        "factors3": {
+            "weight": 126.0,
+            "days_away": 31,
+            "fast_works": 5
+        }
+    }
+}
