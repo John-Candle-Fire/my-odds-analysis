@@ -19,5 +19,29 @@
             "pace_wt": 0.0,
             "volatility": 0.0
         },
-        "score2": 3,
-        "horse_name2": 
+        "score2": 11,
+        "horse_name2": "果然僥倖",
+        "draw2": "2",
+        "score_value2": 3.6,
+        "factors2": {
+            "base": 1.0,
+            "workout": 0.5,
+            "age_pen": -0.5,
+            "jt_bonus": 1.6,
+            "pace_wt": 1.0,
+            "volatility": 0.0
+        },
+        "score3": 5,
+        "horse_name3": "一路精彩",
+        "draw3": "5",
+        "score_value3": 3.1,
+        "factors3": {
+            "base": 1.0,
+            "workout": 0.5,
+            "age_pen": 0.0,
+            "jt_bonus": 1.6,
+            "pace_wt": 0.0,
+            "volatility": 0.0
+        }
+    }
+}

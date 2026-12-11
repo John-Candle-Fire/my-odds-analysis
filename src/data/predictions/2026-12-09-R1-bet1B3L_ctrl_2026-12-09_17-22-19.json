@@ -11,7 +11,7 @@
   "BANKER": 1,
   "BANKER_source": "Q_prediction_rank==1",
   "BANKER_odds": 5.4,
-  "BANKER_total_score": 85.34,
+  "BANKER_total_score": 88.34,
   "LEG1": 4,
   "LEG1_source": "6-10 odds",
   "LEG2": 5,
