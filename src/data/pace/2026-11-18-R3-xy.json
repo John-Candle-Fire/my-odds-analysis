@@ -3,7 +3,7 @@
     "date": "2026-11-18",
     "race_number": 3,
     "class": "第四班",
-    "track": "草地 - C賽道 - 向後移欄",
+    "track": "草地-C賽道-向後移欄",
     "distance": 1200,
     "pace": "中等偏慢",
     "Array": [
@@ -55,6 +55,11 @@
         {
             "horse_number": 10,
             "lead_position": 6,
+            "wide_position": 2
+        },
+        {
+            "horse_number": 11,
+            "lead_position": 3,
             "wide_position": 2
         },
         {

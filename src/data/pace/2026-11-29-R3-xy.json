@@ -58,6 +58,11 @@
             "wide_position": 1
         },
         {
+            "horse_number": 11,
+            "lead_position": 6,
+            "wide_position": 1
+        },
+        {
             "horse_number": 12,
             "lead_position": 4,
             "wide_position": 3

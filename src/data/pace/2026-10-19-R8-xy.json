@@ -3,7 +3,7 @@
     "date": "2026-10-19",
     "race_number": 8,
     "class": "二級賽",
-    "track": "草地 - C+3 賽道",
+    "track": "草地 - C+3賽道",
     "distance": 1600,
     "pace": "中等",
     "Array": [
@@ -51,6 +51,11 @@
             "horse_number": 10,
             "lead_position": 4,
             "wide_position": 1
+        },
+        {
+            "horse_number": 11,
+            "lead_position": 2,
+            "wide_position": 2
         },
         {
             "horse_number": 12,

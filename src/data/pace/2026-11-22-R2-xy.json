@@ -14,7 +14,7 @@
         },
         {
             "horse_number": 2,
-            "lead_position": 1,
+            "lead_position": 2,
             "wide_position": 3
         },
         {
@@ -39,7 +39,7 @@
         },
         {
             "horse_number": 7,
-            "lead_position": 3,
+            "lead_position": 4,
             "wide_position": 3
         },
         {
@@ -54,7 +54,7 @@
         },
         {
             "horse_number": 10,
-            "lead_position": 2,
+            "lead_position": 3,
             "wide_position": 3
         },
         {
@@ -74,7 +74,7 @@
         },
         {
             "horse_number": 14,
-            "lead_position": 4,
+            "lead_position": 5,
             "wide_position": 3
         }
     ]
