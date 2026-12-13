@@ -1,0 +1,38 @@
+{
+    "meta": {
+        "date": "2026-12-13",
+        "race_number": 7,
+        "course": "沙田",
+        "distance": 1600,
+        "class": "一級賽"
+    },
+    "ranking": {
+        "score1": 1,
+        "horse_name1": "祝願",
+        "draw1": "10",
+        "score_value1": 45.36,
+        "factors1": {
+            "weight": 126.0,
+            "days_away": 21,
+            "fast_works": 3
+        },
+        "score2": 7,
+        "horse_name2": "光年魅力",
+        "draw2": "9",
+        "score_value2": 30.9,
+        "factors2": {
+            "weight": 126.0,
+            "days_away": 21,
+            "fast_works": 3
+        },
+        "score3": 5,
+        "horse_name3": "錶之銀河",
+        "draw3": "14",
+        "score_value3": 29.29,
+        "factors3": {
+            "weight": 126.0,
+            "days_away": 21,
+            "fast_works": 4
+        }
+    }
+}

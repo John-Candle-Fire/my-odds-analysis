@@ -1,0 +1,180 @@
+{
+    "metadata": {
+        "date": "2026-12-13",
+        "generated_at": "2026-12-13 10:23:06"
+    },
+    "meeting_context": {
+        "volatility": "HIGH_VOLATILITY",
+        "attacking_stables": [
+            "大衛希斯",
+            "廖康銘",
+            "呂健威",
+            "伍鵬志"
+        ],
+        "attacking_jockeys": [
+            "潘頓",
+            "莫雷拉",
+            "巴米高",
+            "莫雅",
+            "艾兆禮",
+            "韋紀力",
+            "麥文堅"
+        ]
+    },
+    "details": {
+        "stable_attack_stats": [
+            {
+                "trainer": "大衛希斯",
+                "strong_chances_count": 5,
+                "tier": 1
+            },
+            {
+                "trainer": "廖康銘",
+                "strong_chances_count": 4,
+                "tier": 1
+            },
+            {
+                "trainer": "呂健威",
+                "strong_chances_count": 4,
+                "tier": 1
+            },
+            {
+                "trainer": "伍鵬志",
+                "strong_chances_count": 3,
+                "tier": 2
+            }
+        ],
+        "jockey_attack_stats": [
+            {
+                "jockey": "潘頓",
+                "strong_chances_count": 7,
+                "tier": 1
+            },
+            {
+                "jockey": "莫雷拉",
+                "strong_chances_count": 5,
+                "tier": 1
+            },
+            {
+                "jockey": "巴米高",
+                "strong_chances_count": 3,
+                "tier": 1
+            },
+            {
+                "jockey": "莫雅",
+                "strong_chances_count": 3,
+                "tier": 1
+            },
+            {
+                "jockey": "艾兆禮",
+                "strong_chances_count": 3,
+                "tier": 1
+            },
+            {
+                "jockey": "韋紀力",
+                "strong_chances_count": 3,
+                "tier": 2
+            },
+            {
+                "jockey": "麥文堅",
+                "strong_chances_count": 4,
+                "tier": 3
+            }
+        ],
+        "race_volatility": {
+            "1": "CHAOS-Two Contender No Dominant Favorite",
+            "2": "STANDARD-Weak Favorite Race",
+            "3": "STANDARD-Weak Favorite Race",
+            "4": "CHAOS-Super Strong Favorite Race",
+            "5": "CHAOS-Super Strong Favorite Race",
+            "6": "STANDARD-Two Contender No Dominant Favorite",
+            "7": "CHAOS-Multi Contender Dominant Favorite",
+            "8": "CHAOS-Weak Favorite Race",
+            "9": "CHAOS-Two Contender No Dominant Favorite",
+            "10": "STANDARD-Strong Favorite Race"
+        },
+        "traffic_risks": [
+            {
+                "race_number": 7,
+                "bias": "STRONG_FAVOR_INNER",
+                "field_size": 14
+            },
+            {
+                "race_number": 8,
+                "bias": "STRONG_FAVOR_INNER",
+                "field_size": 13
+            }
+        ],
+        "scenario_A_late_steamers": [
+            {
+                "race_number": 1,
+                "late_steamer": 3,
+                "late_steamer_name": "機械之星"
+            },
+            {
+                "race_number": 1,
+                "late_steamer": 9,
+                "late_steamer_name": "馬寶寶"
+            },
+            {
+                "race_number": 6,
+                "late_steamer": 2,
+                "late_steamer_name": "同樣美麗"
+            },
+            {
+                "race_number": 9,
+                "late_steamer": 10,
+                "late_steamer_name": "神衝萬里"
+            }
+        ],
+        "scenario_B_early_favorites": [
+            {
+                "race_number": 3,
+                "early_favorite": 6,
+                "early_favorite_name": "旌採"
+            },
+            {
+                "race_number": 5,
+                "early_favorite": 4,
+                "early_favorite_name": "赤夢"
+            },
+            {
+                "race_number": 9,
+                "early_favorite": 6,
+                "early_favorite_name": "嘉應耀昇"
+            }
+        ],
+        "jockey_upgrades": [
+            {
+                "race": 1,
+                "horse": "馬寶寶",
+                "switch": "袁幸堯(T3) -> 巴米高(T1)"
+            },
+            {
+                "race": 2,
+                "horse": "領駿精彩",
+                "switch": "楊明綸(T3) -> 潘頓(T1)"
+            },
+            {
+                "race": 4,
+                "horse": "天將龍駒",
+                "switch": "周俊樂(T3) -> 莫雷拉(T1)"
+            },
+            {
+                "race": 6,
+                "horse": "同樣美麗",
+                "switch": "鍾易禮(T3) -> 艾兆禮(T1)"
+            },
+            {
+                "race": 6,
+                "horse": "仁仁有餘",
+                "switch": "奧璇璧(T3) -> 莫雷拉(T1)"
+            },
+            {
+                "race": 9,
+                "horse": "禾道豐",
+                "switch": "黃智弘(T4) -> 莫雷拉(T1)"
+            }
+        ]
+    }
+}

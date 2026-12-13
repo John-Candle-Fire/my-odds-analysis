@@ -1,0 +1,38 @@
+{
+    "meta": {
+        "date": "2026-12-13",
+        "race_number": 1,
+        "course": "沙田",
+        "distance": 1200,
+        "class": "第四班"
+    },
+    "ranking": {
+        "score1": 9,
+        "horse_name1": "馬寶寶",
+        "draw1": "3",
+        "score_value1": 27.22,
+        "factors1": {
+            "weight": 126.0,
+            "days_away": 29,
+            "fast_works": 5
+        },
+        "score2": 3,
+        "horse_name2": "機械之星",
+        "draw2": "8",
+        "score_value2": 24.36,
+        "factors2": {
+            "weight": 132.0,
+            "days_away": 162,
+            "fast_works": 4
+        },
+        "score3": 2,
+        "horse_name3": "小吉",
+        "draw3": "7",
+        "score_value3": 18.9,
+        "factors3": {
+            "weight": 133.0,
+            "days_away": 29,
+            "fast_works": 4
+        }
+    }
+}

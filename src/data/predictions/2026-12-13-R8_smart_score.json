@@ -1,0 +1,38 @@
+{
+    "meta": {
+        "date": "2026-12-13",
+        "race_number": 8,
+        "course": "沙田",
+        "distance": 2000,
+        "class": "一級賽"
+    },
+    "ranking": {
+        "score1": 10,
+        "horse_name1": "銀亮奔騰",
+        "draw1": "4",
+        "score_value1": 22.4,
+        "factors1": {
+            "weight": 126.0,
+            "days_away": 21,
+            "fast_works": 2
+        },
+        "score2": 11,
+        "horse_name2": "大至尊",
+        "draw2": "12",
+        "score_value2": 20.58,
+        "factors2": {
+            "weight": 126.0,
+            "days_away": 21,
+            "fast_works": 3
+        },
+        "score3": 8,
+        "horse_name3": "港邊小區",
+        "draw3": "5",
+        "score_value3": 18.6,
+        "factors3": {
+            "weight": 126.0,
+            "days_away": 231,
+            "fast_works": 6
+        }
+    }
+}

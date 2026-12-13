@@ -1,0 +1,123 @@
+{
+  "Race Date": "2026-12-13",
+  "Race Number": 5,
+  "Horses": [
+    {
+      "horseID": "HK_2023_J062",
+      "Horse Number": "1",
+      "Horse Name": "嘉應高昇",
+      "Weight": "126",
+      "Trainer": "大衛希斯",
+      "Jockey": "潘頓",
+      "Post": "6",
+      "First Win Index": "2.5",
+      "Race Day Win Index": "2.5",
+      "lastWin": "1",
+      "lastPosition": "01"
+    },
+    {
+      "horseID": "HK_2023_J358",
+      "Horse Number": "2",
+      "Horse Name": "舉步生風",
+      "Weight": "126",
+      "Trainer": "葉楚航",
+      "Jockey": "麥道朗",
+      "Post": "9",
+      "First Win Index": "13.9",
+      "Race Day Win Index": "14.0",
+      "lastWin": "4.2",
+      "lastPosition": "15"
+    },
+    {
+      "horseID": "HK_2022_H368",
+      "Horse Number": "3",
+      "Horse Name": "精算暴雪",
+      "Weight": "126",
+      "Trainer": "蔡約翰",
+      "Jockey": "艾道拿",
+      "Post": "8",
+      "First Win Index": "4.2",
+      "Race Day Win Index": "4.1",
+      "lastWin": "63",
+      "lastPosition": "02"
+    },
+    {
+      "horseID": "HK_2026_M901",
+      "Horse Number": "4",
+      "Horse Name": "赤夢",
+      "Weight": "126",
+      "Trainer": "蛯名正義",
+      "Jockey": "莫雷拉",
+      "Post": "7",
+      "First Win Index": "57.1",
+      "Race Day Win Index": "30.5",
+      "lastWin": "0",
+      "lastPosition": "0"
+    },
+    {
+      "horseID": "HK_2026_M902",
+      "Horse Number": "5",
+      "Horse Name": "巨星配對",
+      "Weight": "126",
+      "Trainer": "梅田智之",
+      "Jockey": "岩田康誠",
+      "Post": "2",
+      "First Win Index": "99",
+      "Race Day Win Index": "99",
+      "lastWin": "0",
+      "lastPosition": "0"
+    },
+    {
+      "horseID": "HK_2024_K173",
+      "Horse Number": "6",
+      "Horse Name": "翠紅",
+      "Weight": "126",
+      "Trainer": "廖康銘",
+      "Jockey": "艾兆禮",
+      "Post": "4",
+      "First Win Index": "44.5",
+      "Race Day Win Index": "40.2",
+      "lastWin": "108",
+      "lastPosition": "03"
+    },
+    {
+      "horseID": "HK_2026_M903",
+      "Horse Number": "7",
+      "Horse Name": "火爆頭目",
+      "Weight": "126",
+      "Trainer": "宋碩棠",
+      "Jockey": "周俊樂",
+      "Post": "1",
+      "First Win Index": "99",
+      "Race Day Win Index": "99",
+      "lastWin": "0",
+      "lastPosition": "0"
+    },
+    {
+      "horseID": "HK_2026_M904",
+      "Horse Number": "8",
+      "Horse Name": "純魔法",
+      "Weight": "122",
+      "Trainer": "安田翔伍",
+      "Jockey": "岩田望來",
+      "Post": "5",
+      "First Win Index": "6.4",
+      "Race Day Win Index": "6.7",
+      "lastWin": "0",
+      "lastPosition": "0"
+    },
+    {
+      "horseID": "HK_2026_M905",
+      "Horse Number": "9",
+      "Horse Name": "風仙美韻",
+      "Weight": "122",
+      "Trainer": "武英智",
+      "Jockey": "武豊",
+      "Post": "3",
+      "First Win Index": "10.9",
+      "Race Day Win Index": "12.5",
+      "lastWin": "0",
+      "lastPosition": "0"
+    }
+  ]
+}
