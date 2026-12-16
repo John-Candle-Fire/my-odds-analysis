@@ -1,0 +1,38 @@
+{
+    "meta": {
+        "date": "2026-12-16",
+        "race_number": 8,
+        "course": "跑馬地",
+        "distance": 1650,
+        "class": "第三班"
+    },
+    "ranking": {
+        "score1": 2,
+        "horse_name1": "開心老闆",
+        "draw1": "9",
+        "score_value1": 27.2,
+        "factors1": {
+            "weight": 129.0,
+            "days_away": 21,
+            "fast_works": 2
+        },
+        "score2": 11,
+        "horse_name2": "競駿飛翔",
+        "draw2": "1",
+        "score_value2": 20.29,
+        "factors2": {
+            "weight": 118.0,
+            "days_away": 49,
+            "fast_works": 5
+        },
+        "score3": 3,
+        "horse_name3": "志滿同行",
+        "draw3": "8",
+        "score_value3": 14.69,
+        "factors3": {
+            "weight": 128.0,
+            "days_away": 28,
+            "fast_works": 5
+        }
+    }
+}

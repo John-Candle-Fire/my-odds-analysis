@@ -1,0 +1,47 @@
+{
+    "meta": {
+        "date": "2026-12-16",
+        "race_number": 7,
+        "course": "跑馬地",
+        "distance": 1200,
+        "class": "第四班"
+    },
+    "ranking": {
+        "score1": 11,
+        "horse_name1": "飛躍成就",
+        "draw1": "2",
+        "score_value1": 7.699999999999999,
+        "factors1": {
+            "base": 3.0,
+            "workout": 0.5,
+            "age_pen": 0.0,
+            "jt_bonus": 3.1999999999999993,
+            "pace_wt": 1.0,
+            "volatility": 0.0
+        },
+        "score2": 6,
+        "horse_name2": "盈智多寶",
+        "draw2": "3",
+        "score_value2": 6.6,
+        "factors2": {
+            "base": 3.0,
+            "workout": 0.5,
+            "age_pen": 0.0,
+            "jt_bonus": 1.5999999999999996,
+            "pace_wt": 1.5,
+            "volatility": 0.0
+        },
+        "score3": 12,
+        "horse_name3": "魅力知福",
+        "draw3": "10",
+        "score_value3": 5.3,
+        "factors3": {
+            "base": 1.0,
+            "workout": 0.5,
+            "age_pen": 0.0,
+            "jt_bonus": 2.5999999999999996,
+            "pace_wt": 1.2000000000000002,
+            "volatility": 0.0
+        }
+    }
+}

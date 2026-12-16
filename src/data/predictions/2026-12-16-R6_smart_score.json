@@ -1,0 +1,38 @@
+{
+    "meta": {
+        "date": "2026-12-16",
+        "race_number": 6,
+        "course": "跑馬地",
+        "distance": 1650,
+        "class": "第四班"
+    },
+    "ranking": {
+        "score1": 10,
+        "horse_name1": "康昌之星",
+        "draw1": "1",
+        "score_value1": 30.24,
+        "factors1": {
+            "weight": 121.0,
+            "days_away": 35,
+            "fast_works": 4
+        },
+        "score2": 1,
+        "horse_name2": "星願無限",
+        "draw2": "9",
+        "score_value2": 23.04,
+        "factors2": {
+            "weight": 135.0,
+            "days_away": 21,
+            "fast_works": 4
+        },
+        "score3": 6,
+        "horse_name3": "大文豪",
+        "draw3": "10",
+        "score_value3": 21.74,
+        "factors3": {
+            "weight": 128.0,
+            "days_away": 28,
+            "fast_works": 6
+        }
+    }
+}

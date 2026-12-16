@@ -1,0 +1,38 @@
+{
+    "meta": {
+        "date": "2026-12-16",
+        "race_number": 4,
+        "course": "跑馬地",
+        "distance": 1800,
+        "class": "第四班"
+    },
+    "ranking": {
+        "score1": 3,
+        "horse_name1": "竣誠駒",
+        "draw1": "12",
+        "score_value1": 37.17,
+        "factors1": {
+            "weight": 130.0,
+            "days_away": 21,
+            "fast_works": 4
+        },
+        "score2": 4,
+        "horse_name2": "家樂寶駒",
+        "draw2": "10",
+        "score_value2": 30.45,
+        "factors2": {
+            "weight": 130.0,
+            "days_away": 21,
+            "fast_works": 2
+        },
+        "score3": 8,
+        "horse_name3": "風起雲湧",
+        "draw3": "9",
+        "score_value3": 26.21,
+        "factors3": {
+            "weight": 127.0,
+            "days_away": 49,
+            "fast_works": 5
+        }
+    }
+}

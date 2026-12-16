@@ -1,0 +1,38 @@
+{
+    "meta": {
+        "date": "2026-12-16",
+        "race_number": 9,
+        "course": "跑馬地",
+        "distance": 1000,
+        "class": "第三班"
+    },
+    "ranking": {
+        "score1": 8,
+        "horse_name1": "佐治傳奇",
+        "draw1": "5",
+        "score_value1": 49.14,
+        "factors1": {
+            "weight": 122.0,
+            "days_away": 28,
+            "fast_works": 4
+        },
+        "score2": 2,
+        "horse_name2": "福進",
+        "draw2": "9",
+        "score_value2": 32.0,
+        "factors2": {
+            "weight": 125.0,
+            "days_away": 32,
+            "fast_works": 2
+        },
+        "score3": 1,
+        "horse_name3": "紅逸舍",
+        "draw3": "8",
+        "score_value3": 29.4,
+        "factors3": {
+            "weight": 130.0,
+            "days_away": 14,
+            "fast_works": 2
+        }
+    }
+}
