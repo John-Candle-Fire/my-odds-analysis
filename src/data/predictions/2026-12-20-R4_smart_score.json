@@ -1,0 +1,38 @@
+{
+    "meta": {
+        "date": "2026-12-20",
+        "race_number": 4,
+        "course": "沙田",
+        "distance": 1200,
+        "class": "第五班"
+    },
+    "ranking": {
+        "score1": 9,
+        "horse_name1": "大浪園田",
+        "draw1": "3",
+        "score_value1": 28.46,
+        "factors1": {
+            "weight": 129.0,
+            "days_away": 14,
+            "fast_works": 1
+        },
+        "score2": 4,
+        "horse_name2": "悠然常勝",
+        "draw2": "12",
+        "score_value2": 20.28,
+        "factors2": {
+            "weight": 133.0,
+            "days_away": 18,
+            "fast_works": 1
+        },
+        "score3": 6,
+        "horse_name3": "勝在當下",
+        "draw3": "6",
+        "score_value3": 19.92,
+        "factors3": {
+            "weight": 133.0,
+            "days_away": 14,
+            "fast_works": 2
+        }
+    }
+}

@@ -1,0 +1,38 @@
+{
+    "meta": {
+        "date": "2026-12-20",
+        "race_number": 3,
+        "course": "沙田",
+        "distance": 1000,
+        "class": "第四班"
+    },
+    "ranking": {
+        "score1": 14,
+        "horse_name1": "飛來霸",
+        "draw1": "4",
+        "score_value1": 21.8,
+        "factors1": {
+            "weight": 124.0,
+            "days_away": 28,
+            "fast_works": 4
+        },
+        "score2": 2,
+        "horse_name2": "好好運",
+        "draw2": "11",
+        "score_value2": 21.6,
+        "factors2": {
+            "weight": 134.0,
+            "days_away": 28,
+            "fast_works": 4
+        },
+        "score3": 4,
+        "horse_name3": "常嚐發財",
+        "draw3": "14",
+        "score_value3": 19.53,
+        "factors3": {
+            "weight": 129.0,
+            "days_away": 28,
+            "fast_works": 4
+        }
+    }
+}

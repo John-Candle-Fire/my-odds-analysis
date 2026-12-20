@@ -1,0 +1,38 @@
+{
+    "meta": {
+        "date": "2026-12-20",
+        "race_number": 6,
+        "course": "沙田",
+        "distance": 1400,
+        "class": "第四班"
+    },
+    "ranking": {
+        "score1": 11,
+        "horse_name1": "飛馬精英",
+        "draw1": "8",
+        "score_value1": 25.8,
+        "factors1": {
+            "weight": 128.0,
+            "days_away": 21,
+            "fast_works": 3
+        },
+        "score2": 3,
+        "horse_name2": "錶之光速",
+        "draw2": "3",
+        "score_value2": 23.9,
+        "factors2": {
+            "weight": 133.0,
+            "days_away": 28,
+            "fast_works": 6
+        },
+        "score3": 10,
+        "horse_name3": "成就非凡",
+        "draw3": "5",
+        "score_value3": 22.68,
+        "factors3": {
+            "weight": 128.0,
+            "days_away": 36,
+            "fast_works": 5
+        }
+    }
+}

@@ -1,0 +1,38 @@
+{
+    "meta": {
+        "date": "2026-12-20",
+        "race_number": 10,
+        "course": "沙田",
+        "distance": 1200,
+        "class": "第二班"
+    },
+    "ranking": {
+        "score1": 2,
+        "horse_name1": "致力之城",
+        "draw1": "8",
+        "score_value1": 51.6,
+        "factors1": {
+            "weight": 132.0,
+            "days_away": 14,
+            "fast_works": 3
+        },
+        "score2": 12,
+        "horse_name2": "跨境寶馬",
+        "draw2": "12",
+        "score_value2": 46.08,
+        "factors2": {
+            "weight": 118.0,
+            "days_away": 28,
+            "fast_works": 6
+        },
+        "score3": 7,
+        "horse_name3": "正本巨星",
+        "draw3": "9",
+        "score_value3": 44.93,
+        "factors3": {
+            "weight": 124.0,
+            "days_away": 36,
+            "fast_works": 3
+        }
+    }
+}

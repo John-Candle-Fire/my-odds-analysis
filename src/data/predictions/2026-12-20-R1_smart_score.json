@@ -1,0 +1,38 @@
+{
+    "meta": {
+        "date": "2026-12-20",
+        "race_number": 1,
+        "course": "沙田",
+        "distance": 1400,
+        "class": "第四班（條件限制）"
+    },
+    "ranking": {
+        "score1": 2,
+        "horse_name1": "星系之錶",
+        "draw1": "5",
+        "score_value1": 24.48,
+        "factors1": {
+            "weight": 129.0,
+            "days_away": 14,
+            "fast_works": 2
+        },
+        "score2": 1,
+        "horse_name2": "精算無雙",
+        "draw2": "14",
+        "score_value2": 21.6,
+        "factors2": {
+            "weight": 135.0,
+            "days_away": 36,
+            "fast_works": 6
+        },
+        "score3": 6,
+        "horse_name3": "逍遙",
+        "draw3": "2",
+        "score_value3": 15.12,
+        "factors3": {
+            "weight": 128.0,
+            "days_away": 36,
+            "fast_works": 5
+        }
+    }
+}
