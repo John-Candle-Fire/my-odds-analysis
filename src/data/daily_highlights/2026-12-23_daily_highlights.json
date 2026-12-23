@@ -1,0 +1,151 @@
+{
+    "metadata": {
+        "date": "2026-12-23",
+        "generated_at": "2026-12-23 17:52:31"
+    },
+    "meeting_context": {
+        "volatility": "STANDARD",
+        "attacking_stables": [
+            "姚本輝",
+            "方嘉柏",
+            "呂健威",
+            "羅富全",
+            "沈集成",
+            "游達榮",
+            "伍鵬志",
+            "徐雨石"
+        ],
+        "attacking_jockeys": [
+            "紀仁安",
+            "田泰安",
+            "杜苑欣",
+            "巴度",
+            "麥文堅",
+            "黎應揚"
+        ]
+    },
+    "details": {
+        "stable_attack_stats": [
+            {
+                "trainer": "姚本輝",
+                "strong_chances_count": 7,
+                "tier": 1
+            },
+            {
+                "trainer": "方嘉柏",
+                "strong_chances_count": 6,
+                "tier": 1
+            },
+            {
+                "trainer": "呂健威",
+                "strong_chances_count": 5,
+                "tier": 1
+            },
+            {
+                "trainer": "羅富全",
+                "strong_chances_count": 4,
+                "tier": 1
+            },
+            {
+                "trainer": "沈集成",
+                "strong_chances_count": 3,
+                "tier": 1
+            },
+            {
+                "trainer": "游達榮",
+                "strong_chances_count": 3,
+                "tier": 2
+            },
+            {
+                "trainer": "伍鵬志",
+                "strong_chances_count": 3,
+                "tier": 2
+            },
+            {
+                "trainer": "徐雨石",
+                "strong_chances_count": 4,
+                "tier": 3
+            }
+        ],
+        "jockey_attack_stats": [
+            {
+                "jockey": "紀仁安",
+                "strong_chances_count": 4,
+                "tier": 1
+            },
+            {
+                "jockey": "田泰安",
+                "strong_chances_count": 6,
+                "tier": 2
+            },
+            {
+                "jockey": "杜苑欣",
+                "strong_chances_count": 5,
+                "tier": 2
+            },
+            {
+                "jockey": "巴度",
+                "strong_chances_count": 4,
+                "tier": 2
+            },
+            {
+                "jockey": "麥文堅",
+                "strong_chances_count": 8,
+                "tier": 3
+            },
+            {
+                "jockey": "黎應揚",
+                "strong_chances_count": 3,
+                "tier": 3
+            }
+        ],
+        "race_volatility": {
+            "1": "STANDARD-Two Contender No Dominant Favorite",
+            "2": "STANDARD-Strong Favorite Race",
+            "3": "STANDARD-Multi Contender Dominant Favorite",
+            "4": "CHAOS-Two Contender No Dominant Favorite",
+            "5": "STANDARD-Two Contender No Dominant Favorite",
+            "6": "STANDARD-Strong Favorite Race",
+            "7": "STANDARD-Multi Contender Dominant Favorite",
+            "8": "CHAOS-Two Contender No Dominant Favorite",
+            "9": "STANDARD-Weak Favorite Race"
+        },
+        "traffic_risks": [],
+        "scenario_A_late_steamers": [
+            {
+                "race_number": 5,
+                "late_steamer": 7,
+                "late_steamer_name": "銳逸"
+            }
+        ],
+        "scenario_B_early_favorites": [
+            {
+                "race_number": 8,
+                "early_favorite": 4,
+                "early_favorite_name": "利高八斗"
+            },
+            {
+                "race_number": 9,
+                "early_favorite": 12,
+                "early_favorite_name": "盈好威楓"
+            }
+        ],
+        "jockey_upgrades": [
+            {
+                "race": 1,
+                "horse": "良駒好友",
+                "switch": "麥文堅(T3) -> 紀仁安(T1)"
+            },
+            {
+                "race": 6,
+                "horse": "奇異歡星",
+                "switch": "黃智弘(T4) -> 紀仁安(T1)"
+            },
+            {
+                "race": 8,
+                "horse": "利高八斗",
+                "switch": "袁幸堯(T3) -> 紀仁安(T1)"
+            }
+        ]
+    }
+}

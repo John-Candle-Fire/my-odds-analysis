@@ -1,0 +1,38 @@
+{
+    "meta": {
+        "date": "2026-12-23",
+        "race_number": 9,
+        "course": "跑馬地",
+        "distance": 1650,
+        "class": "第二班"
+    },
+    "ranking": {
+        "score1": 5,
+        "horse_name1": "幸運派彩",
+        "draw1": "1",
+        "score_value1": 43.44,
+        "factors1": {
+            "weight": 125.0,
+            "days_away": 14,
+            "fast_works": 2
+        },
+        "score2": 12,
+        "horse_name2": "盈好威楓",
+        "draw2": "3",
+        "score_value2": 40.8,
+        "factors2": {
+            "weight": 118.0,
+            "days_away": 21,
+            "fast_works": 3
+        },
+        "score3": 2,
+        "horse_name3": "包裝福星",
+        "draw3": "5",
+        "score_value3": 29.99,
+        "factors3": {
+            "weight": 135.0,
+            "days_away": 42,
+            "fast_works": 5
+        }
+    }
+}

@@ -1,0 +1,23 @@
+{
+  "race_date": "2026-12-23",
+  "race_number": 4,
+  "type": "RTG",
+  "RTG1": 11,
+  "score1": 47.42,
+  "RTG2": 1,
+  "score2": 39.2,
+  "RTG3": 9,
+  "score3": 38.11,
+  "RTG4": 6,
+  "score4": 30.61,
+  "model_metadata": {
+    "requested_model_course": "HV",
+    "model_course": "HV",
+    "model_file": "models\\ml_models_HV.pkl",
+    "model_sha256": "337816a9a59bb329d1bf7b49c3c92bae83e8bf2e2f03ba3090ede1adb25262f9",
+    "model_fallback": false,
+    "selected_withdrawal_snapshot": "../scrapeFolder\\racing_data\\2026-12-23\\race_4\\2026-12-23-R4-odds_2026-12-23_17-17-03.json",
+    "withdrawal_snapshot_status": "selected_preoff_snapshot",
+    "withdrawn_runners": []
+  }
+}

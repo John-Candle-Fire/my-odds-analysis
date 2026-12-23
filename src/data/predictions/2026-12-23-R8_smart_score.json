@@ -1,0 +1,47 @@
+{
+    "meta": {
+        "date": "2026-12-23",
+        "race_number": 8,
+        "course": "跑馬地",
+        "distance": 1200,
+        "class": "第三班"
+    },
+    "ranking": {
+        "score1": 12,
+        "horse_name1": "價值傳承",
+        "draw1": "10",
+        "score_value1": 6.8,
+        "factors1": {
+            "base": 1.0,
+            "workout": 0.5,
+            "age_pen": 0.0,
+            "jt_bonus": 2.5999999999999996,
+            "pace_wt": 2.7,
+            "volatility": 0.0
+        },
+        "score2": 4,
+        "horse_name2": "利高八斗",
+        "draw2": "3",
+        "score_value2": 4.7,
+        "factors2": {
+            "base": -0.5,
+            "workout": 0.5,
+            "age_pen": 0.0,
+            "jt_bonus": 3.2,
+            "pace_wt": 1.5,
+            "volatility": 0.0
+        },
+        "score3": 2,
+        "horse_name3": "粵港資駒",
+        "draw3": "1",
+        "score_value3": 4.1,
+        "factors3": {
+            "base": 1.0,
+            "workout": 0.5,
+            "age_pen": 0.0,
+            "jt_bonus": 1.6,
+            "pace_wt": 0.9999999999999996,
+            "volatility": 0.0
+        }
+    }
+}

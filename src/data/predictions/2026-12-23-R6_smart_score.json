@@ -1,0 +1,47 @@
+{
+    "meta": {
+        "date": "2026-12-23",
+        "race_number": 6,
+        "course": "跑馬地",
+        "distance": 1200,
+        "class": "第四班"
+    },
+    "ranking": {
+        "score1": 3,
+        "horse_name1": "莊家班",
+        "draw1": "3",
+        "score_value1": 8.075,
+        "factors1": {
+            "base": 3.0,
+            "workout": 0.5,
+            "age_pen": 0.0,
+            "jt_bonus": 3.1999999999999993,
+            "pace_wt": 1.375,
+            "volatility": 0.0
+        },
+        "score2": 5,
+        "horse_name2": "勝於藍",
+        "draw2": "1",
+        "score_value2": 3.475,
+        "factors2": {
+            "base": 0.0,
+            "workout": 0.5,
+            "age_pen": 0.0,
+            "jt_bonus": 1.6,
+            "pace_wt": 1.375,
+            "volatility": 0.0
+        },
+        "score3": 12,
+        "horse_name3": "共同享樂",
+        "draw3": "12",
+        "score_value3": 3.175,
+        "factors3": {
+            "base": 1.0,
+            "workout": 0.5,
+            "age_pen": 0.0,
+            "jt_bonus": 2.5999999999999996,
+            "pace_wt": -0.9249999999999998,
+            "volatility": 0.0
+        }
+    }
+}

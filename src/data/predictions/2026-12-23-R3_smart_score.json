@@ -1,0 +1,38 @@
+{
+    "meta": {
+        "date": "2026-12-23",
+        "race_number": 3,
+        "course": "跑馬地",
+        "distance": 2200,
+        "class": "第三班"
+    },
+    "ranking": {
+        "score1": 12,
+        "horse_name1": "捷威",
+        "draw1": "6",
+        "score_value1": 43.92,
+        "factors1": {
+            "weight": 116.0,
+            "days_away": 39,
+            "fast_works": 5
+        },
+        "score2": 10,
+        "horse_name2": "幸運威龍",
+        "draw2": "4",
+        "score_value2": 32.97,
+        "factors2": {
+            "weight": 117.0,
+            "days_away": 21,
+            "fast_works": 4
+        },
+        "score3": 2,
+        "horse_name3": "好實力",
+        "draw3": "1",
+        "score_value3": 30.6,
+        "factors3": {
+            "weight": 131.0,
+            "days_away": 21,
+            "fast_works": 4
+        }
+    }
+}
