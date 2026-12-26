@@ -1,0 +1,38 @@
+{
+    "meta": {
+        "date": "2026-12-26",
+        "race_number": 7,
+        "course": "沙田",
+        "distance": 1650,
+        "class": "第三班"
+    },
+    "ranking": {
+        "score1": 13,
+        "horse_name1": "精明選擇",
+        "draw1": "4",
+        "score_value1": 35.39,
+        "factors1": {
+            "weight": 115.0,
+            "days_away": 20,
+            "fast_works": 4
+        },
+        "score2": 2,
+        "horse_name2": "滿心星",
+        "draw2": "5",
+        "score_value2": 27.12,
+        "factors2": {
+            "weight": 135.0,
+            "days_away": 20,
+            "fast_works": 1
+        },
+        "score3": 12,
+        "horse_name3": "奮鬥心",
+        "draw3": "9",
+        "score_value3": 21.36,
+        "factors3": {
+            "weight": 118.0,
+            "days_away": 20,
+            "fast_works": 4
+        }
+    }
+}

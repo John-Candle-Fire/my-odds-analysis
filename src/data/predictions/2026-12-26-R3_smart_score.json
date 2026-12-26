@@ -1,0 +1,38 @@
+{
+    "meta": {
+        "date": "2026-12-26",
+        "race_number": 3,
+        "course": "沙田",
+        "distance": 2000,
+        "class": "第二班"
+    },
+    "ranking": {
+        "score1": 2,
+        "horse_name1": "紫荊傳令",
+        "draw1": "2",
+        "score_value1": 49.82,
+        "factors1": {
+            "weight": 131.0,
+            "days_away": 34,
+            "fast_works": 4
+        },
+        "score2": 8,
+        "horse_name2": "昭易搵",
+        "draw2": "7",
+        "score_value2": 29.11,
+        "factors2": {
+            "weight": 116.0,
+            "days_away": 13,
+            "fast_works": 0
+        },
+        "score3": 4,
+        "horse_name3": "奔放",
+        "draw3": "8",
+        "score_value3": 28.51,
+        "factors3": {
+            "weight": 124.0,
+            "days_away": 34,
+            "fast_works": 6
+        }
+    }
+}

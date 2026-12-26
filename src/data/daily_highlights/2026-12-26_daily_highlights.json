@@ -1,0 +1,196 @@
+{
+    "metadata": {
+        "date": "2026-12-26",
+        "generated_at": "2026-12-26 10:50:31"
+    },
+    "meeting_context": {
+        "volatility": "STANDARD",
+        "attacking_stables": [
+            "蔡約翰",
+            "方嘉柏",
+            "告東尼",
+            "羅富全",
+            "沈集成",
+            "姚本輝",
+            "廖康銘",
+            "游達榮",
+            "伍鵬志"
+        ],
+        "attacking_jockeys": [
+            "艾兆禮",
+            "杜苑欣",
+            "田泰安",
+            "何澤堯",
+            "麥文堅",
+            "黎應揚",
+            "鍾易禮",
+            "潘明輝",
+            "梁家俊"
+        ]
+    },
+    "details": {
+        "stable_attack_stats": [
+            {
+                "trainer": "蔡約翰",
+                "strong_chances_count": 6,
+                "tier": 1
+            },
+            {
+                "trainer": "方嘉柏",
+                "strong_chances_count": 4,
+                "tier": 1
+            },
+            {
+                "trainer": "告東尼",
+                "strong_chances_count": 4,
+                "tier": 1
+            },
+            {
+                "trainer": "羅富全",
+                "strong_chances_count": 4,
+                "tier": 1
+            },
+            {
+                "trainer": "沈集成",
+                "strong_chances_count": 3,
+                "tier": 1
+            },
+            {
+                "trainer": "姚本輝",
+                "strong_chances_count": 3,
+                "tier": 1
+            },
+            {
+                "trainer": "廖康銘",
+                "strong_chances_count": 3,
+                "tier": 1
+            },
+            {
+                "trainer": "游達榮",
+                "strong_chances_count": 6,
+                "tier": 2
+            },
+            {
+                "trainer": "伍鵬志",
+                "strong_chances_count": 3,
+                "tier": 2
+            }
+        ],
+        "jockey_attack_stats": [
+            {
+                "jockey": "艾兆禮",
+                "strong_chances_count": 7,
+                "tier": 1
+            },
+            {
+                "jockey": "杜苑欣",
+                "strong_chances_count": 5,
+                "tier": 2
+            },
+            {
+                "jockey": "田泰安",
+                "strong_chances_count": 3,
+                "tier": 2
+            },
+            {
+                "jockey": "何澤堯",
+                "strong_chances_count": 3,
+                "tier": 2
+            },
+            {
+                "jockey": "麥文堅",
+                "strong_chances_count": 9,
+                "tier": 3
+            },
+            {
+                "jockey": "黎應揚",
+                "strong_chances_count": 4,
+                "tier": 3
+            },
+            {
+                "jockey": "鍾易禮",
+                "strong_chances_count": 3,
+                "tier": 3
+            },
+            {
+                "jockey": "潘明輝",
+                "strong_chances_count": 3,
+                "tier": 3
+            },
+            {
+                "jockey": "梁家俊",
+                "strong_chances_count": 3,
+                "tier": 3
+            }
+        ],
+        "race_volatility": {
+            "1": "STANDARD-Strong Favorite Race",
+            "2": "STANDARD-Two Contender No Dominant Favorite",
+            "3": "STANDARD-Super Strong Favorite Race",
+            "4": "STANDARD-Strong Favorite Race",
+            "5": "CHAOS-Two Contender No Dominant Favorite",
+            "6": "CHAOS-Strong Favorite Race",
+            "7": "STANDARD-Weak Favorite Race",
+            "8": "CHAOS-Strong Favorite Race",
+            "9": "STANDARD-Two Contender No Dominant Favorite",
+            "10": "CHAOS-Two Contender No Dominant Favorite",
+            "11": "CHAOS-Strong Favorite Race"
+        },
+        "traffic_risks": [],
+        "scenario_A_late_steamers": [
+            {
+                "race_number": 3,
+                "late_steamer": 6,
+                "late_steamer_name": "勇霸神駒"
+            },
+            {
+                "race_number": 7,
+                "late_steamer": 7,
+                "late_steamer_name": "安泰"
+            },
+            {
+                "race_number": 7,
+                "late_steamer": 11,
+                "late_steamer_name": "哪吒"
+            },
+            {
+                "race_number": 11,
+                "late_steamer": 7,
+                "late_steamer_name": "天王星"
+            }
+        ],
+        "scenario_B_early_favorites": [],
+        "jockey_upgrades": [
+            {
+                "race": 1,
+                "horse": "萬里雲",
+                "switch": "潘明輝(T3) -> 艾兆禮(T1)"
+            },
+            {
+                "race": 2,
+                "horse": "悠悠乾坤",
+                "switch": "奧璇璧(T3) -> 紀仁安(T1)"
+            },
+            {
+                "race": 3,
+                "horse": "安騁",
+                "switch": "麥文堅(T3) -> 艾兆禮(T1)"
+            },
+            {
+                "race": 4,
+                "horse": "孤風潛影",
+                "switch": "潘明輝(T3) -> 紀仁安(T1)"
+            },
+            {
+                "race": 5,
+                "horse": "極速寶寶",
+                "switch": "蔡明紹(T3) -> 艾兆禮(T1)"
+            },
+            {
+                "race": 7,
+                "horse": "安泰",
+                "switch": "黎應揚(T3) -> 艾兆禮(T1)"
+            }
+        ]
+    }
+}

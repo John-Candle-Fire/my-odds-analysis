@@ -1,0 +1,23 @@
+{
+  "race_date": "2026-12-26",
+  "race_number": 1,
+  "type": "RTG",
+  "RTG1": 2,
+  "score1": 36.03,
+  "RTG2": 9,
+  "score2": 35.39,
+  "RTG3": 14,
+  "score3": 31.68,
+  "RTG4": 3,
+  "score4": 30.17,
+  "model_metadata": {
+    "requested_model_course": "ST",
+    "model_course": "ST",
+    "model_file": "models\\ml_models_ST.pkl",
+    "model_sha256": "7ff27570c09f62f4e45885fbd8428d83cbd4b5c2b3971e317de4d4c10482f1c3",
+    "model_fallback": false,
+    "selected_withdrawal_snapshot": "../scrapeFolder\\racing_data\\2026-12-26\\race_1\\2026-12-26-R1-odds_2026-12-26_10-39-01.json",
+    "withdrawal_snapshot_status": "selected_preoff_snapshot",
+    "withdrawn_runners": []
+  }
+}

@@ -1,0 +1,38 @@
+{
+    "meta": {
+        "date": "2026-12-26",
+        "race_number": 1,
+        "course": "沙田",
+        "distance": 1200,
+        "class": "第五班"
+    },
+    "ranking": {
+        "score1": 2,
+        "horse_name1": "萬里雲",
+        "draw1": "3",
+        "score_value1": 19.4,
+        "factors1": {
+            "weight": 135.0,
+            "days_away": 42,
+            "fast_works": 4
+        },
+        "score2": 3,
+        "horse_name2": "大才",
+        "draw2": "7",
+        "score_value2": 18.24,
+        "factors2": {
+            "weight": 135.0,
+            "days_away": 24,
+            "fast_works": 5
+        },
+        "score3": 9,
+        "horse_name3": "牛精豪情",
+        "draw3": "11",
+        "score_value3": 17.77,
+        "factors3": {
+            "weight": 126.0,
+            "days_away": 34,
+            "fast_works": 5
+        }
+    }
+}

@@ -1,0 +1,38 @@
+{
+    "meta": {
+        "date": "2026-12-26",
+        "race_number": 10,
+        "course": "沙田",
+        "distance": 1200,
+        "class": "第三班"
+    },
+    "ranking": {
+        "score1": 1,
+        "horse_name1": "重新出發",
+        "draw1": "1",
+        "score_value1": 17.28,
+        "factors1": {
+            "weight": 135.0,
+            "days_away": 27,
+            "fast_works": 5
+        },
+        "score2": 5,
+        "horse_name2": "環保巨星",
+        "draw2": "7",
+        "score_value2": 17.28,
+        "factors2": {
+            "weight": 124.0,
+            "days_away": 42,
+            "fast_works": 5
+        },
+        "score3": 4,
+        "horse_name3": "開心指數",
+        "draw3": "6",
+        "score_value3": 16.38,
+        "factors3": {
+            "weight": 129.0,
+            "days_away": 27,
+            "fast_works": 5
+        }
+    }
+}

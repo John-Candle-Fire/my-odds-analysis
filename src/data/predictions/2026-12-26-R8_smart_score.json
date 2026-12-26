@@ -1,0 +1,38 @@
+{
+    "meta": {
+        "date": "2026-12-26",
+        "race_number": 8,
+        "course": "沙田",
+        "distance": 1000,
+        "class": "第三班"
+    },
+    "ranking": {
+        "score1": 1,
+        "horse_name1": "好好戀愛",
+        "draw1": "3",
+        "score_value1": 27.5,
+        "factors1": {
+            "weight": 135.0,
+            "days_away": 27,
+            "fast_works": 2
+        },
+        "score2": 14,
+        "horse_name2": "祥勝鷹駒",
+        "draw2": "9",
+        "score_value2": 23.62,
+        "factors2": {
+            "weight": 116.0,
+            "days_away": 27,
+            "fast_works": 2
+        },
+        "score3": 5,
+        "horse_name3": "㩒住贏",
+        "draw3": "8",
+        "score_value3": 20.74,
+        "factors3": {
+            "weight": 126.0,
+            "days_away": 62,
+            "fast_works": 4
+        }
+    }
+}

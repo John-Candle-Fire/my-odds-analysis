@@ -1,0 +1,110 @@
+{
+  "Race Date": "2026-12-26",
+  "Race Number": 3,
+  "Horses": [
+    {
+      "horseID": "HK_2022_H452",
+      "Horse Number": "1",
+      "Horse Name": "安騁",
+      "Weight": "135",
+      "Trainer": "蔡約翰",
+      "Jockey": "艾兆禮",
+      "Post": "1",
+      "First Win Index": "44.5",
+      "Race Day Win Index": "18.1",
+      "lastWin": "18",
+      "lastPosition": "07"
+    },
+    {
+      "horseID": "HK_2025_L108",
+      "Horse Number": "2",
+      "Horse Name": "紫荊傳令",
+      "Weight": "131",
+      "Trainer": "游達榮",
+      "Jockey": "麥文堅",
+      "Post": "2",
+      "First Win Index": "2.5",
+      "Race Day Win Index": "2.5",
+      "lastWin": "4.8",
+      "lastPosition": "01"
+    },
+    {
+      "horseID": "HK_2025_L513",
+      "Horse Number": "3",
+      "Horse Name": "勇謀神駒",
+      "Weight": "124",
+      "Trainer": "沈集成",
+      "Jockey": "杜苑欣",
+      "Post": "4",
+      "First Win Index": "4.5",
+      "Race Day Win Index": "4.6",
+      "lastWin": "9",
+      "lastPosition": "04"
+    },
+    {
+      "horseID": "HK_2024_K156",
+      "Horse Number": "4",
+      "Horse Name": "奔放",
+      "Weight": "124",
+      "Trainer": "告東尼",
+      "Jockey": "田泰安",
+      "Post": "8",
+      "First Win Index": "12.1",
+      "Race Day Win Index": "11.9",
+      "lastWin": "19",
+      "lastPosition": "05"
+    },
+    {
+      "horseID": "HK_2023_J050",
+      "Horse Number": "5",
+      "Horse Name": "非惟僥倖",
+      "Weight": "121",
+      "Trainer": "姚本輝",
+      "Jockey": "梁家俊",
+      "Post": "6",
+      "First Win Index": "44.5",
+      "Race Day Win Index": "23.5",
+      "lastWin": "35",
+      "lastPosition": "05"
+    },
+    {
+      "horseID": "HK_2026_M123",
+      "Horse Number": "6",
+      "Horse Name": "勇霸神駒",
+      "Weight": "120",
+      "Trainer": "沈集成",
+      "Jockey": "黃智弘",
+      "Post": "5",
+      "First Win Index": "37.1",
+      "Race Day Win Index": "85.8",
+      "lastWin": "12",
+      "lastPosition": "10"
+    },
+    {
+      "horseID": "HK_2026_M062",
+      "Horse Number": "7",
+      "Horse Name": "川河靈駒",
+      "Weight": "119",
+      "Trainer": "方嘉柏",
+      "Jockey": "蔡明紹",
+      "Post": "3",
+      "First Win Index": "34.2",
+      "Race Day Win Index": "49.5",
+      "lastWin": "53",
+      "lastPosition": "06"
+    },
+    {
+      "horseID": "HK_2023_J339",
+      "Horse Number": "8",
+      "Horse Name": "昭易搵",
+      "Weight": "116",
+      "Trainer": "方嘉柏",
+      "Jockey": "巴度",
+      "Post": "7",
+      "First Win Index": "5.1",
+      "Race Day Win Index": "5.9",
+      "lastWin": "18",
+      "lastPosition": "02"
+    }
+  ]
+}

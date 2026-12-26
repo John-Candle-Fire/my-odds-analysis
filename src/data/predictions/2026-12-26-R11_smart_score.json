@@ -1,0 +1,38 @@
+{
+    "meta": {
+        "date": "2026-12-26",
+        "race_number": 11,
+        "course": "沙田",
+        "distance": 1400,
+        "class": "第三班"
+    },
+    "ranking": {
+        "score1": 13,
+        "horse_name1": "美麗大獎",
+        "draw1": "1",
+        "score_value1": 35.52,
+        "factors1": {
+            "weight": 117.0,
+            "days_away": 20,
+            "fast_works": 4
+        },
+        "score2": 6,
+        "horse_name2": "競駿皇者",
+        "draw2": "7",
+        "score_value2": 21.04,
+        "factors2": {
+            "weight": 123.0,
+            "days_away": 27,
+            "fast_works": 2
+        },
+        "score3": 2,
+        "horse_name3": "星月飛雲",
+        "draw3": "10",
+        "score_value3": 21.0,
+        "factors3": {
+            "weight": 130.0,
+            "days_away": 20,
+            "fast_works": 3
+        }
+    }
+}
