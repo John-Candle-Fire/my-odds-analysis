@@ -1,0 +1,38 @@
+{
+    "meta": {
+        "date": "2026-12-29",
+        "race_number": 1,
+        "course": "跑馬地",
+        "distance": 1650,
+        "class": "第五班"
+    },
+    "ranking": {
+        "score1": 8,
+        "horse_name1": "銳一",
+        "draw1": "9",
+        "score_value1": 29.83,
+        "factors1": {
+            "weight": 126.0,
+            "days_away": 6,
+            "fast_works": 0
+        },
+        "score2": 7,
+        "horse_name2": "獎星",
+        "draw2": "2",
+        "score_value2": 14.62,
+        "factors2": {
+            "weight": 128.0,
+            "days_away": 27,
+            "fast_works": 6
+        },
+        "score3": 5,
+        "horse_name3": "星光快驅",
+        "draw3": "3",
+        "score_value3": 7.92,
+        "factors3": {
+            "weight": 133.0,
+            "days_away": 30,
+            "fast_works": 5
+        }
+    }
+}
