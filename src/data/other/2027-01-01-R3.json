@@ -1,0 +1,97 @@
+{
+  "Race Date": "2027-01-01",
+  "Race Number": 3,
+  "Horses": [
+    {
+      "horseID": "HK_2025_L112",
+      "Horse Number": "1",
+      "Horse Name": "包裝戰仕",
+      "Weight": "135",
+      "Trainer": "沈集成",
+      "Jockey": "潘頓",
+      "Post": "2",
+      "First Win Index": "2.5",
+      "Race Day Win Index": "2.5",
+      "lastWin": "1.5",
+      "lastPosition": "01"
+    },
+    {
+      "horseID": "HK_2023_J127",
+      "Horse Number": "2",
+      "Horse Name": "太陽勇士",
+      "Weight": "134",
+      "Trainer": "大衛希斯",
+      "Jockey": "袁幸堯",
+      "Post": "3",
+      "First Win Index": "37.1",
+      "Race Day Win Index": "34.1",
+      "lastWin": "16",
+      "lastPosition": "12"
+    },
+    {
+      "horseID": "HK_2025_L148",
+      "Horse Number": "3",
+      "Horse Name": "超輕鬆",
+      "Weight": "131",
+      "Trainer": "姚本輝",
+      "Jockey": "周俊樂",
+      "Post": "5",
+      "First Win Index": "6.8",
+      "Race Day Win Index": "7.6",
+      "lastWin": "15",
+      "lastPosition": "09"
+    },
+    {
+      "horseID": "HK_2023_J534",
+      "Horse Number": "4",
+      "Horse Name": "風再起時",
+      "Weight": "128",
+      "Trainer": "巫偉傑",
+      "Jockey": "梁家俊",
+      "Post": "1",
+      "First Win Index": "6.4",
+      "Race Day Win Index": "6.3",
+      "lastWin": "19",
+      "lastPosition": "08"
+    },
+    {
+      "horseID": "HK_2025_L230",
+      "Horse Number": "5",
+      "Horse Name": "櫻花酒杯",
+      "Weight": "124",
+      "Trainer": "呂健威",
+      "Jockey": "何澤堯",
+      "Post": "7",
+      "First Win Index": "11.2",
+      "Race Day Win Index": "11.6",
+      "lastWin": "4.1",
+      "lastPosition": "11"
+    },
+    {
+      "horseID": "HK_2023_J260",
+      "Horse Number": "6",
+      "Horse Name": "一起美麗",
+      "Weight": "119",
+      "Trainer": "蔡約翰",
+      "Jockey": "艾兆禮",
+      "Post": "4",
+      "First Win Index": "11.6",
+      "Race Day Win Index": "22.4",
+      "lastWin": "28",
+      "lastPosition": "02"
+    },
+    {
+      "horseID": "HK_2025_L153",
+      "Horse Number": "7",
+      "Horse Name": "千帆駒",
+      "Weight": "117",
+      "Trainer": "蘇偉賢",
+      "Jockey": "巴度",
+      "Post": "6",
+      "First Win Index": "10.4",
+      "Race Day Win Index": "6.7",
+      "lastWin": "12",
+      "lastPosition": "04"
+    }
+  ]
+}

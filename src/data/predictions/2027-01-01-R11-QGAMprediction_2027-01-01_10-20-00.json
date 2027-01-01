@@ -1,0 +1,14 @@
+{
+  "race_date": "2027-01-01",
+  "race_number": 11,
+  "timestamp_source": "2027-01-01_10-20-00",
+  "type": "QGAM",
+  "QGAM": 8,
+  "QGAM2": 12,
+  "QGAM3": 3,
+  "QGAM4": 9,
+  "QGAMDelta": 9,
+  "QGAMDelta2": 12,
+  "QGAMDelta3": 8,
+  "QGAMDelta4": 4
+}

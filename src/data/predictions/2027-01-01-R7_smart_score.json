@@ -1,0 +1,38 @@
+{
+    "meta": {
+        "date": "2027-01-01",
+        "race_number": 7,
+        "course": "沙田",
+        "distance": 1400,
+        "class": "第四班"
+    },
+    "ranking": {
+        "score1": 3,
+        "horse_name1": "熱氣球",
+        "draw1": "4",
+        "score_value1": 31.61,
+        "factors1": {
+            "weight": 132.0,
+            "days_away": 19,
+            "fast_works": 2
+        },
+        "score2": 12,
+        "horse_name2": "好運年",
+        "draw2": "14",
+        "score_value2": 26.33,
+        "factors2": {
+            "weight": 122.0,
+            "days_away": 26,
+            "fast_works": 5
+        },
+        "score3": 1,
+        "horse_name3": "愛馬心",
+        "draw3": "8",
+        "score_value3": 19.7,
+        "factors3": {
+            "weight": 134.0,
+            "days_away": 19,
+            "fast_works": 3
+        }
+    }
+}

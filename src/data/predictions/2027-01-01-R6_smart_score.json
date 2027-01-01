@@ -1,0 +1,38 @@
+{
+    "meta": {
+        "date": "2027-01-01",
+        "race_number": 6,
+        "course": "沙田",
+        "distance": 1600,
+        "class": "第四班"
+    },
+    "ranking": {
+        "score1": 13,
+        "horse_name1": "你知我寶",
+        "draw1": "10",
+        "score_value1": 38.45,
+        "factors1": {
+            "weight": 121.0,
+            "days_away": 26,
+            "fast_works": 4
+        },
+        "score2": 6,
+        "horse_name2": "潮州高球",
+        "draw2": "11",
+        "score_value2": 22.05,
+        "factors2": {
+            "weight": 129.0,
+            "days_away": 33,
+            "fast_works": 5
+        },
+        "score3": 3,
+        "horse_name3": "量子力奇",
+        "draw3": "13",
+        "score_value3": 20.66,
+        "factors3": {
+            "weight": 134.0,
+            "days_away": 26,
+            "fast_works": 4
+        }
+    }
+}

@@ -1,0 +1,38 @@
+{
+    "meta": {
+        "date": "2027-01-01",
+        "race_number": 5,
+        "course": "沙田",
+        "distance": 1000,
+        "class": "第四班"
+    },
+    "ranking": {
+        "score1": 2,
+        "horse_name1": "極速神影",
+        "draw1": "13",
+        "score_value1": 33.14,
+        "factors1": {
+            "weight": 134.0,
+            "days_away": 96,
+            "fast_works": 6
+        },
+        "score2": 14,
+        "horse_name2": "佳佳友",
+        "draw2": "4",
+        "score_value2": 21.84,
+        "factors2": {
+            "weight": 117.0,
+            "days_away": 16,
+            "fast_works": 2
+        },
+        "score3": 12,
+        "horse_name3": "金創福威",
+        "draw3": "7",
+        "score_value3": 21.31,
+        "factors3": {
+            "weight": 118.0,
+            "days_away": 40,
+            "fast_works": 6
+        }
+    }
+}

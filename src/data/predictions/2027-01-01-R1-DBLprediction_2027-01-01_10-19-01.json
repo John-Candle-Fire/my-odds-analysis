@@ -1,0 +1,14 @@
+{
+  "race_date": "2027-01-01",
+  "race_number": 1,
+  "timestamp_source": "2027-01-01_10-19-01",
+  "type": "DBL",
+  "DBL1": 1,
+  "DBL2": 8,
+  "DBL3": 13,
+  "analysis_type": "dd_insider_detection",
+  "methods_used": [
+    "dd_first_leg_underlay"
+  ],
+  "total_signals": 14
+}

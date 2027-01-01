@@ -1,0 +1,38 @@
+{
+    "meta": {
+        "date": "2027-01-01",
+        "race_number": 10,
+        "course": "沙田",
+        "distance": 1600,
+        "class": "第三班"
+    },
+    "ranking": {
+        "score1": 2,
+        "horse_name1": "泰力",
+        "draw1": "4",
+        "score_value1": 40.61,
+        "factors1": {
+            "weight": 133.0,
+            "days_away": 23,
+            "fast_works": 5
+        },
+        "score2": 7,
+        "horse_name2": "步風影",
+        "draw2": "6",
+        "score_value2": 19.66,
+        "factors2": {
+            "weight": 124.0,
+            "days_away": 33,
+            "fast_works": 4
+        },
+        "score3": 9,
+        "horse_name3": "自然動力",
+        "draw3": "11",
+        "score_value3": 14.4,
+        "factors3": {
+            "weight": 121.0,
+            "days_away": 33,
+            "fast_works": 3
+        }
+    }
+}

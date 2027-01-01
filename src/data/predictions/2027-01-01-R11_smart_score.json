@@ -1,0 +1,38 @@
+{
+    "meta": {
+        "date": "2027-01-01",
+        "race_number": 11,
+        "course": "沙田",
+        "distance": 1400,
+        "class": "第三班"
+    },
+    "ranking": {
+        "score1": 14,
+        "horse_name1": "閃電奇駿",
+        "draw1": "2",
+        "score_value1": 41.76,
+        "factors1": {
+            "weight": 115.0,
+            "days_away": 16,
+            "fast_works": 3
+        },
+        "score2": 1,
+        "horse_name2": "綠野飛馳",
+        "draw2": "10",
+        "score_value2": 31.97,
+        "factors2": {
+            "weight": 133.0,
+            "days_away": 173,
+            "fast_works": 6
+        },
+        "score3": 8,
+        "horse_name3": "仁仁有餘",
+        "draw3": "1",
+        "score_value3": 25.8,
+        "factors3": {
+            "weight": 120.0,
+            "days_away": 19,
+            "fast_works": 1
+        }
+    }
+}

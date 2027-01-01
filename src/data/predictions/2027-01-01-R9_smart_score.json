@@ -1,0 +1,38 @@
+{
+    "meta": {
+        "date": "2027-01-01",
+        "race_number": 9,
+        "course": "沙田",
+        "distance": 1200,
+        "class": "第三班"
+    },
+    "ranking": {
+        "score1": 2,
+        "horse_name1": "超和平",
+        "draw1": "10",
+        "score_value1": 39.69,
+        "factors1": {
+            "weight": 132.0,
+            "days_away": 33,
+            "fast_works": 4
+        },
+        "score2": 1,
+        "horse_name2": "伯樂之星",
+        "draw2": "14",
+        "score_value2": 14.4,
+        "factors2": {
+            "weight": 134.0,
+            "days_away": 19,
+            "fast_works": 4
+        },
+        "score3": 10,
+        "horse_name3": "官金騏",
+        "draw3": "8",
+        "score_value3": 11.76,
+        "factors3": {
+            "weight": 122.0,
+            "days_away": 26,
+            "fast_works": 4
+        }
+    }
+}

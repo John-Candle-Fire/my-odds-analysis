@@ -1,0 +1,38 @@
+{
+    "meta": {
+        "date": "2027-01-01",
+        "race_number": 4,
+        "course": "沙田",
+        "distance": 2000,
+        "class": "第四班"
+    },
+    "ranking": {
+        "score1": 10,
+        "horse_name1": "捷足奔馳",
+        "draw1": "14",
+        "score_value1": 31.75,
+        "factors1": {
+            "weight": 122.0,
+            "days_away": 54,
+            "fast_works": 4
+        },
+        "score2": 3,
+        "horse_name2": "澄心知遇",
+        "draw2": "8",
+        "score_value2": 21.65,
+        "factors2": {
+            "weight": 131.0,
+            "days_away": 12,
+            "fast_works": 2
+        },
+        "score3": 11,
+        "horse_name3": "晉步贏",
+        "draw3": "6",
+        "score_value3": 18.38,
+        "factors3": {
+            "weight": 120.0,
+            "days_away": 16,
+            "fast_works": 2
+        }
+    }
+}

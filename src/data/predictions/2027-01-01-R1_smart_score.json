@@ -1,0 +1,38 @@
+{
+    "meta": {
+        "date": "2027-01-01",
+        "race_number": 1,
+        "course": "沙田",
+        "distance": 1000,
+        "class": "第五班"
+    },
+    "ranking": {
+        "score1": 1,
+        "horse_name1": "鄉村樂韻",
+        "draw1": "9",
+        "score_value1": 35.03,
+        "factors1": {
+            "weight": 135.0,
+            "days_away": 177,
+            "fast_works": 6
+        },
+        "score2": 11,
+        "horse_name2": "建測精英",
+        "draw2": "7",
+        "score_value2": 22.75,
+        "factors2": {
+            "weight": 122.0,
+            "days_away": 61,
+            "fast_works": 5
+        },
+        "score3": 8,
+        "horse_name3": "增旺",
+        "draw3": "10",
+        "score_value3": 19.32,
+        "factors3": {
+            "weight": 128.0,
+            "days_away": 16,
+            "fast_works": 2
+        }
+    }
+}

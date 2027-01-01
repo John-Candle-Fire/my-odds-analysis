@@ -1,0 +1,23 @@
+{
+  "race_date": "2027-01-01",
+  "race_number": 4,
+  "type": "RTG",
+  "RTG1": 4,
+  "score1": 33.39,
+  "RTG2": 11,
+  "score2": 31.06,
+  "RTG3": 13,
+  "score3": 29.51,
+  "RTG4": 3,
+  "score4": 25.44,
+  "model_metadata": {
+    "requested_model_course": "ST",
+    "model_course": "ST",
+    "model_file": "models\\ml_models_ST.pkl",
+    "model_sha256": "7ff27570c09f62f4e45885fbd8428d83cbd4b5c2b3971e317de4d4c10482f1c3",
+    "model_fallback": false,
+    "selected_withdrawal_snapshot": "../scrapeFolder\\racing_data\\2027-01-01\\race_4\\2027-01-01-R4-odds_2027-01-01_10-19-19.json",
+    "withdrawal_snapshot_status": "selected_preoff_snapshot",
+    "withdrawn_runners": []
+  }
+}
